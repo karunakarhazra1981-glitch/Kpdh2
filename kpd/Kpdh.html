@@ -1,0 +1,72 @@
+
+import os
+from dotenv import load_dotenv
+from fastapi import FastAPI, HTTPException
+from pydantic import BaseModel, Field
+from openai import OpenAI
+
+load_dotenv()
+
+app = FastAPI(title="KPDH KarunaAI")
+
+class ChatRequest(BaseModel):
+    message: str = Field(min_length=1, max_length=8000)
+
+class ChatResponse(BaseModel):
+    reply: str
+
+@app.get("/")
+def home():
+    return {"app": "KPDH KarunaAI", "status": "running"}
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
+
+@app.post("/chat", response_model=ChatResponse)
+def chat(req: ChatRequest):
+    api_key = os.getenv("OPENAI_API_KEY")
+
+    if not api_key:
+        raise HTTPException(
+            status_code=503,
+            detail="AI API key not configured"
+        )
+
+    try:
+        client = OpenAI(api_key=api_key)
+
+        response = client.responses.create(
+            model=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
+            instructions="""
+            You are KPDH KarunaAI.
+
+            Help with:
+            Mathematics
+            Physics
+            Scientific Research
+            Education
+            Coding
+            Innovation
+            Skill Development
+
+            Explain clearly.
+            Show calculations when useful.
+            Distinguish verified scientific facts
+            from hypotheses and proposed theories.
+            Never claim unverified research is proven.
+            """,
+            input=req.message
+        )
+
+        return ChatResponse(
+            reply=response.output_text
+        )
+
+    except Exception as e:
+        print("AI Error:", str(e))
+
+        raise HTTPException(
+            status_code=502,
+            detail="AI request failed"
+        )
