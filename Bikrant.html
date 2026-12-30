@@ -1,5 +1,5 @@
 <!-- KEY LINE 2 RE PASTE KARO -->
-<script>letMY-KEY="AQ.Ab8RN6IrUQNj01uiq2fhId_uSO62qA7suuWQxcBXwMIrexzypg<\script><DOCTYPE
+<script>let MY_KEY="PASTE_KEY_HERE";</script>
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BIKRANT AI ♾️ REAL V5</title>
@@ -60,9 +60,9 @@ let verbs={"go":"Go - Went - Gone (Jiba)","eat":"Eat - Ate - Eaten (Khaiba)","wr
 async function realAI(){
 let inp=document.getElementById('realMsg');let q=inp.value;if(!q)return;
 let chat=document.getElementById('realChat');chat.innerHTML+="<br><br><b>Tume:</b> "+q+"<br><b>AI Bhabuchhi... ⏳</b>";chat.scrollTop=chat.scrollHeight;inp.value="";
-if(MYKEY==="PASTE_KEY_HERE"){chat.innerHTML+="<br><b>AI:</b> Key Deini! Line 2 Re Key Paste Karo 🙏";return;}
+if(MY_KEY==="PASTE_KEY_HERE"){chat.innerHTML+="<br><b>AI:</b> Key Deini! Line 2 Re Key Paste Karo 🙏";return;}
 try{
-let r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="+MYKEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:"Tume Bikrant AI, Odia+English mix re simple katha kaho. Prasna: "+q}]}]})});
+let r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="+MY_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:"Tume Bikrant AI, Odia+English mix re simple katha kaho. Prasna: "+q}]}]})});
 let d=await r.json();let a=d.candidates[0].content.parts[0].text;
 chat.innerHTML+="<br><b>Real AI ♾️:</b> "+a;chat.scrollTop=chat.scrollHeight;
 }catch(e){chat.innerHTML+="<br><b>AI:</b> Key Bhul / Net Nahin! 🙏";}
