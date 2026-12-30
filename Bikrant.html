@@ -1,44 +1,8 @@
-<!DOCTYPE html>
-<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIKRANT AI ♾️ REAL V4</title><!-- KEY ETHE PASTE KARO - LINE 2 -->
+<!-- KEY LINE 2 RE PASTE KARO -->
 <script>let MY_KEY="PASTE_KEY_HERE";</script>
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIKRANT REAL AI</title>
-<style>
-body{background:#000;color:#fff;text-align:center;font-family:Arial;padding:10px}
-.box{background:#111;border:2px solid #ff9900;border-radius:20px;padding:18px;margin:12px auto;max-width:540px}
-input{width:92%;padding:14px;border-radius:12px;border:none;font-size:16px}
-button{background:#ff9900;padding:14px;width:95%;border:none;border-radius:12px;font-weight:bold;font-size:17px;margin-top:7px}
-.chat{background:#222;border-radius:12px;padding:12px;text-align:left;min-height:150px;max-height:300px;overflow:auto}
-</style></head><body>
-<h1 style="color:#ff9900">🤖 BIKRANT REAL AI ♾️</h1>
-<p>ChatGPT Bhali Real AI!</p>
-<div class="box">
-<div class="chat" id="chat">Bikrant Real AI: Namaskar! Mu Real AI! Jaha Pachariba Kahibi! 😊</div>
-<input id="msg" placeholder="Jaha Pachariba Lekho... Story, Essay, Code">
-<button onclick="realAI()">PACHARO 🚀</button>
-</div>
-<div class="box">
-<h2>🧮 MATH</h2>
-<input id="math" placeholder="200 ra 28%"><button onclick="solveMath()" style="background:#ffcc00">SOLVE</button>
-<div id="mathAns" style="color:#ffff00;margin-top:10px;font-size:20px"></div>
-</div>
-<script>
-async function realAI(){
-let inp=document.getElementById('msg');let q=inp.value;if(!q)return;
-let chat=document.getElementById('chat');chat.innerHTML+="<br><br><b>Tume:</b> "+q+"<br><b>AI Bhabuchhi... ⏳</b>";chat.scrollTop=chat.scrollHeight;inp.value="";
-if(MY_KEY==="PASTE_KEY_HERE"){chat.innerHTML+="<br><b>AI:</b> Key Deini! Upara PASTE_KEY_HERE Jaga Re Key Paste Karo 🙏";return;}
-try{
-let r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="+MY_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:"Tume Bikrant AI, Odia+English mix re simple katha kaho. Prasna: "+q}]}]})});
-let d=await r.json();let a=d.candidates[0].content.parts[0].text;
-chat.innerHTML+="<br><b>Real AI ♾️:</b> "+a;chat.scrollTop=chat.scrollHeight;
-}catch(e){chat.innerHTML+="<br><b>AI:</b> Key Bhul / Net Nahin! 🙏";}
-}
-function solveMath(){let v=document.getElementById('math').value.toLowerCase().replace("ra","").trim();let m=v.match(/(\d+).*?(\d+)\s*%/);let o="";if(m){let a=parseFloat(m[1]),b=parseFloat(m[2]);o=a+" ra "+b+"% = "+(a*b/100);}else{try{o="Answer = "+eval(v)}catch(e){o="Bhull Lekha"}}document.getElementById('mathAns').innerText=o;}
-</script>
-<p>© BIKRANT REAL AI - Karunakar Hazra</p>
-</body></html>
+<title>BIKRANT AI ♾️ REAL V5</title>
 <style>
 body{background:#000;color:#fff;text-align:center;font-family:Arial;padding:10px}
 .box{background:#111;border:2px solid #00ff88;border-radius:20px;padding:18px;margin:12px auto;max-width:540px}
@@ -47,19 +11,17 @@ button{background:#00ff88;padding:13px;width:95%;border:none;border-radius:12px;
 .chat{background:#222;border-radius:12px;padding:12px;text-align:left;min-height:120px;max-height:280px;overflow:auto}
 select{width:95%;padding:13px;border-radius:12px;font-size:16px}
 </style></head><body>
-<h1 style="color:#00ff88">🧠 BIKRANT AI ♾️ REAL</h1>
-<p>REAL AI • CHAT • MATH • DICTIONARY • ALGEBRA • CALCULUS • GRAMMAR</p>
-<p>⭐ Coins - ♾️ | Rank - #1 🏆</p>
+<h1 style="color:#00ff88">🧠 BIKRANT AI ♾️ REAL V5</h1>
+<p>REAL AI • MATH • DICTIONARY • ALGEBRA • CALCULUS • GRAMMAR</p>
 
 <div class="box" style="border-color:#ff9900">
-<h2>🤖 REAL AI CHAT - GEMINI ♾️</h2>
-<div class="chat" id="realChat">Bikrant Real AI: Namaskar! Mu Ebe Real AI! Jaha Pachariba, Mu Kahibi! 😊<br><br>Key Deini Thile Tala Chhota AI Chaliba!</div>
-<input id="realMsg" placeholder="Jaha Pachariba Lekho... Story, Essay, Code...">
-<button onclick="realAI()" style="background:#ff9900">REAL AI KU PACHARO 🚀</button>
-<p style="font-size:12px;color:#aaa">Key Nahin Thile Bi Chhota AI Uttara Deba!</p>
+<h2>🤖 REAL AI CHAT</h2>
+<div class="chat" id="realChat">Bikrant Real AI: Namaskar! Mu Real AI! Jaha Pachariba Kahibi! 😊</div>
+<input id="realMsg" placeholder="Jaha Pachariba Lekho... Story, Essay, Code">
+<button onclick="realAI()" style="background:#ff9900">PACHARO 🚀</button>
 </div>
 
-<div class="box"><h2>💬 CHHOTA AI CHAT</h2>
+<div class="box"><h2>💬 CHHOTA AI</h2>
 <div class="chat" id="chat">Bikrant AI: Namaskar!</div>
 <input id="msg" placeholder="Ethe Lekho..."><button onclick="ask()">SEND</button></div>
 
@@ -80,36 +42,33 @@ select{width:95%;padding:13px;border-radius:12px;font-size:16px}
 <input id="cal" placeholder="x^2 , x^3 , 3x^2"><button onclick="solveCal()" style="background:#ff9900">SOLVE CALCULUS</button>
 <div id="calAns" style="color:#ff9900;margin-top:10px;font-size:19px;font-weight:bold"></div></div>
 
-<div class="box"><h2>📐 MATH FORMULA</h2>
+<div class="box"><h2>📐 FORMULA</h2>
 <select id="form" onchange="showForm()"><option value="">Formula Bacho...</option><option value="area">Area</option><option value="algebraF">Algebra Formula</option><option value="trig">Trigonometry</option><option value="profit">Labha %</option><option value="speed">Speed</option><option value="si">Interest</option></select>
 <div id="formAns" style="color:#ffff00;margin-top:10px;font-size:17px;text-align:left"></div></div>
 
-<div class="box"><h2>✍️ ENGLISH GRAMMAR</h2>
+<div class="box"><h2>✍️ GRAMMAR</h2>
 <select id="gram" onchange="showGram()"><option value="">Grammar Bacho...</option><option value="tense">Tense</option><option value="voice">Active/Passive</option><option value="narration">Narration</option><option value="article">A/An/The</option><option value="preposition">Preposition</option><option value="verb">Verb Forms</option></select>
 <div id="gramAns" style="color:#00ff88;margin-top:10px;font-size:17px;text-align:left"></div>
 <input id="gramWord" placeholder="Verb - Go, Eat"><button onclick="doVerb()" style="background:#00ccff">VERB FORM</button>
 <div id="verbAns" style="color:#00ccff;margin-top:10px;font-size:18px;font-weight:bold"></div></div>
 
-<div class="box"><h2>📚 RESEARCH ♾️</h2><p>EXP-001 to EXP-999 ✅</p><button onclick="alert('EXP-007 START! 🚀')">🚀 EXP-007 START</button></div>
+<div class="box"><h2>📚 RESEARCH ♾️</h2><p>EXP-001 to EXP-999 ✅ | Rank #1 🏆</p><button onclick="alert('EXP-007 START! 🚀')">🚀 EXP-007 START</button></div>
 
 <script>
-let API_KEY="ETHE_TUMA_GEMINI_KEY_PASTE_KARO";
 let dict={"love":"Bhal Paiba ❤️","water":"Pani 💧","book":"Bahi 📚","sun":"Surjya ☀️","moon":"Chandra 🌙","friend":"Sanga","mother":"Maa ❤️","father":"Bapa","food":"Khaiba","house":"Ghara","school":"Bidyalaya","happy":"Khusi","sad":"Dukhi","big":"Bada","small":"Chhota","dog":"Kukura","cat":"Bilei","tree":"Gachha","money":"Tanka","time":"Samaya","dream":"Swapna","life":"Jibana","world":"Duniya","rain":"Barsa","fire":"Nian","sky":"Akasa","sea":"Samudra","king":"Raja","heart":"Hrudaya","eat":"Khaiba","drink":"Piba","sleep":"Soiba","read":"Padhiba","write":"Lekhiba","go":"Jiba","come":"Asiba","help":"Sahajya","today":"Aji","tomorrow":"Kali"};
 let verbs={"go":"Go - Went - Gone (Jiba)","eat":"Eat - Ate - Eaten (Khaiba)","write":"Write - Wrote - Written (Lekhiba)","read":"Read - Read - Read (Padhiba)","speak":"Speak - Spoke - Spoken (Kahiba)","see":"See - Saw - Seen (Dekhiba)","come":"Come - Came - Come (Asiba)","give":"Give - Gave - Given (Deba)","take":"Take - Took - Taken (Neba)","do":"Do - Did - Done (Kariba)","run":"Run - Ran - Run (Daudiba)","drink":"Drink - Drank - Drunk (Piba)","sleep":"Sleep - Slept - Slept (Soiba)"};
-
 async function realAI(){
 let inp=document.getElementById('realMsg');let q=inp.value;if(!q)return;
 let chat=document.getElementById('realChat');chat.innerHTML+="<br><br><b>Tume:</b> "+q+"<br><b>AI Bhabuchhi... ⏳</b>";chat.scrollTop=chat.scrollHeight;inp.value="";
-if(API_KEY==="ETHE_TUMA_GEMINI_KEY_PASTE_KARO"||API_KEY.length<10){
-chat.innerHTML+="<br><b>Real AI:</b> Key Deini! Ebe Chhota AI Kahuchhi - "+smallAnswer(q.toLowerCase());chat.scrollTop=cAQ.Ab8RN6IrUQNj01uiq2fhId_uSO62qA7suuWQxcBXwMIrexzypgwait fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="+API_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:"Tume Bikrant AI, Odia + English mix re simple katha kaho. Prasna: "+q}]}]})});
-let data=await res.json();let ans=data.candidates[0].content.parts[0].text;
-chat.innerHTML+="<br><b>Real AI ♾️:</b> "+ans;chat.scrollTop=chat.scrollHeight;
-}catch(e){chat.innerHTML+="<br><b>Real AI:</b> Key Bhul / Net Nahin! Chhota AI: "+smallAnswer(q.toLowerCase());}
+if(MY_KEY==="PASTE_KEY_HERE"){chat.innerHTML+="<br><b>AI:</b> Key Deini! Line 2 Re Key Paste Karo 🙏";return;}
+try{
+let r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="+MY_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:"Tume Bikrant AI, Odia+English mix re simple katha kaho. Prasna: "+q}]}]})});
+let d=await r.json();let a=d.candidates[0].content.parts[0].text;
+chat.innerHTML+="<br><b>Real AI ♾️:</b> "+a;chat.scrollTop=chat.scrollHeight;
+}catch(e){chat.innerHTML+="<br><b>AI:</b> Key Bhul / Net Nahin! 🙏";}
 }
-function smallAnswer(m){
-if(m.includes("good morning"))return "Good Morning! ☀️";if(m.includes("bikrant"))return "BIKRANT = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";if(dict[m])return m+" = "+dict[m];return "Bhala Prasna! Key Dele Mu Au Bhal Kahibi 🙏";
-}
-function ask(){let inp=document.getElementById('msg');let m=inp.value.toLowerCase();let chat=document.getElementById('chat');let r=smallAnswer(m);if(m.includes("hello")||m.includes("hi"))r="Hello! 👋";chat.innerHTML+="<br><br><b>Tume:</b> "+inp.value+"<br><b>AI:</b> "+r;chat.scrollTop=chat.scrollHeight;inp.value="";}
+function smallAnswer(m){if(m.includes("good morning"))return "Good Morning! ☀️";if(m.includes("bikrant"))return "BIKRANT = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";if(dict[m])return m+" = "+dict[m];return "Bhala Prasna! 🙏";}
+function ask(){let inp=document.getElementById('msg');let m=inp.value.toLowerCase();let chat=document.getElementById('chat');let r=smallAnswer(m);chat.innerHTML+="<br><br><b>Tume:</b> "+inp.value+"<br><b>AI:</b> "+r;chat.scrollTop=chat.scrollHeight;inp.value="";}
 function solveMath(){let v=document.getElementById('math').value.toLowerCase().replace("ra","").trim();let o="";let mm=v.match(/(\d+).*?(\d+)\s*%/);if(mm){let a=parseFloat(mm[1]),b=parseFloat(mm[2]);o=a+" ra "+b+"% = "+(a*b/100);}else if(v.includes("pi"))o="Pi = 3.14159";else if(v.includes("*")||v.includes("+")||v.includes("-")||v.includes("/")){try{o="Answer = "+eval(v)}catch(e){o="Bhull Lekha"}}else o="Math Lekho!";document.getElementById('mathAns').innerText=o;}
 function doDic(){let w=document.getElementById('dic').value.toLowerCase().trim();document.getElementById('dicAns').innerText=w+" = "+(dict[w]||"Janini 🙏");}
 function solveAlg(){let v=document.getElementById('alg').value.toLowerCase().replace(/\s/g,"");let ans="";try{let p=v.split("=");let l=p[0],r=parseFloat(p[1]);let mm=l.match(/^(-?\d*)x([+-]\d+)?$/);if(mm){let a=mm[1]===""||mm[1]==="-"?(mm[1]==="-"?-1:1):parseFloat(mm[1]);let b=mm[2]?parseFloat(mm[2]):0;let x=(r-b)/a;ans="x = "+x+" ✅";}else ans="Eg - 2x+5=15";}catch(e){ans="Bhull Lekha";}document.getElementById('algAns').innerText=ans;}
@@ -118,5 +77,5 @@ function showForm(){let f=document.getElementById('form').value;let o="";if(f===
 function showGram(){let g=document.getElementById('gram').value;let o="";if(g==="tense")o="Present: I go<br>Past: I went<br>Future: I will go";if(g==="voice")o="Active: Ram eats mango<br>Passive: Mango is eaten by Ram";if(g==="narration")o="Direct: He said, 'I am happy'<br>Indirect: He said that he was happy";if(g==="article")o="A boy, An apple, The sun";if(g==="preposition")o="In Daringbadi, On Monday, At 5 PM";if(g==="verb")o="Go-Went-Gone, Eat-Ate-Eaten";document.getElementById('gramAns').innerHTML=o;}
 function doVerb(){let w=document.getElementById('gramWord').value.toLowerCase().trim();document.getElementById('verbAns').innerText=verbs[w]||"Janini 🙏";}
 </script>
-<p>© BIKRANT AI ♾️ REAL V4 - Karunakar Hazra</p>
+<p>© BIKRANT AI ♾️ REAL V5 - Karunakar Hazra</p>
 </body></html>
