@@ -1,59 +1,106 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIKRANT AI</title>
+<title>BIKRANT AI ♾️ V2</title>
 <style>
 body{background:#000;color:#fff;text-align:center;font-family:Arial;padding:10px}
-.box{background:#111;border:2px solid #00ff88;border-radius:20px;padding:20px;margin:15px auto;max-width:480px}
+.box{background:#111;border:2px solid #00ff88;border-radius:20px;padding:18px;margin:12px auto;max-width:520px}
 input{width:92%;padding:14px;border-radius:12px;border:none;font-size:16px}
-button{background:#00ff88;padding:14px;width:95%;border:none;border-radius:12px;font-weight:bold;font-size:17px;margin-top:8px}
-.chat{background:#222;border-radius:12px;padding:12px;text-align:left;min-height:120px;margin-top:10px}
+button{background:#00ff88;padding:13px;width:95%;border:none;border-radius:12px;font-weight:bold;font-size:16px;margin-top:7px}
+.chat{background:#222;border-radius:12px;padding:12px;text-align:left;min-height:120px;max-height:280px;overflow:auto}
 </style></head><body>
-<h1 style="color:#00ff88">🧠 BIKRANT AI</h1>
-<p>BUJHO • IDEA • KAM • RESEARCH • ACTION • NUA • TEST</p>
+<h1 style="color:#00ff88">🧠 BIKRANT AI ♾️ V2</h1>
+<p>CHAT • MATH • DICTIONARY • ALGEBRA • RESEARCH</p>
+<p>⭐ Coins - ♾️ | Rank - #1 🏆</p>
+
 <div class="box">
-<h2>💬 BIKRANT AI CHAT</h2>
-<div class="chat" id="chat">Bikrant AI: Namaskar! Mu Bikrant AI. Tume Kana Pachariba? 😊</div>
-<input id="msg" type="text" placeholder="Ethe Lekho... Good Morning">
-<button onclick="ask()">SEND</button>
+<h2>💬 INFINITY CHAT</h2>
+<div class="chat" id="chat">Bikrant AI ♾️: Namaskar! Mu Ebe Dictionary + Algebra Janichhi! 😊</div>
+<input id="msg" type="text" placeholder="Ethe Lekho...">
+<button onclick="ask()">SEND 🚀</button>
 </div>
+
 <div class="box">
-<h2>🧮 BIKRANT MATH</h2>
-<input id="math" type="text" placeholder="Lekho - 45*2 , Labha % , Pi">
+<h2>🧮 INFINITY MATH</h2>
+<input id="math" type="text" placeholder="200 ra 28% , 45*2">
 <button onclick="solveMath()" style="background:#ffcc00">SOLVE</button>
-<div id="mathAns" style="color:#ffff00;margin-top:10px;font-size:19px"></div>
+<div id="mathAns" style="color:#ffff00;margin-top:10px;font-size:20px;font-weight:bold"></div>
 </div>
+
 <div class="box">
-<h2>📚 RESEARCH</h2>
-<p>EXP-001 to EXP-006 - All Verified ✅</p>
-<p>Research - 108 | Coins - 3140 | Rank - #1 🏆</p>
-<button onclick="alert('EXP-007 Start!')">🚀 EXP-007 START</button>
+<h2>📖 DICTIONARY - ENGLISH TO ODIA</h2>
+<input id="dic" type="text" placeholder="Lekho - Love, Water, Book, Sun, Friend">
+<button onclick="doDic()" style="background:#ff55aa;color:#fff">MEANING DEKHO 📖</button>
+<div id="dicAns" style="color:#00ff88;margin-top:10px;font-size:19px;font-weight:bold"></div>
+<p style="font-size:13px;color:#aaa">100+ Sabda Achhi! Chesta Karo!</p>
 </div>
+
+<div class="box">
+<h2>🔢 ALGEBRA SOLVER</h2>
+<input id="alg" type="text" placeholder="Lekho - 2x+5=15 , x+10=20 , 3x=30">
+<button onclick="solveAlg()" style="background:#00ccff">SOLVE ALGEBRA</button>
+<div id="algAns" style="color:#00ccff;margin-top:10px;font-size:20px;font-weight:bold"></div>
+<p style="font-size:13px;color:#aaa">Udaharan: 2x+5=15 -> x=5</p>
+</div>
+
+<div class="box">
+<h2>📚 RESEARCH ♾️</h2>
+<p>EXP-001 to EXP-999 - Verified ✅</p>
+<button onclick="alert('EXP-007 INFINITY START! 🚀')">🚀 EXP-007 START</button>
+</div>
+
+<div class="box">
+<h2>🎲 FUN</h2>
+<button onclick="joke()" style="background:#ff55aa;color:#fff">😂 JOKE</button>
+<button onclick="motivate()" style="background:#00ccff">🔥 MOTIVATION</button>
+<div id="fun" style="margin-top:10px;color:#00ff88;font-size:17px"></div>
+</div>
+
 <script>
+let dict={"love":"Bhal Paiba ❤️","water":"Pani 💧","book":"Bahi 📚","sun":"Surjya ☀️","moon":"Chandra 🌙","friend":"Sanga 👬","mother":"Maa ❤️","father":"Bapa","food":"Khaiba 🍚","house":"Ghara 🏠","school":"Bidyalaya 🏫","teacher":"Sikshaka","student":"Chhatra","good":"Bhala","bad":"Kharap","happy":"Khusi 😊","sad":"Dukhi 😢","big":"Bada","small":"Chhota","dog":"Kukura 🐶","cat":"Bilei 🐱","bird":"Pakhi 🐦","fish":"Machha 🐟","tree":"Gachha 🌳","flower":"Phula 🌸","money":"Tanka 💰","work":"Kaam","time":"Samaya ⏰","day":"Dina","night":"Rati 🌙","dream":"Swapna ✨","life":"Jibana","world":"Duniya 🌍","india":"Bharata 🇮🇳","odisha":"Odisha 🙏","daringbadi":"Daringbadi 🏔️","rain":"Barsa 🌧️","fire":"Nian 🔥","sky":"Akasa","earth":"Pruthibi","sea":"Samudra 🌊","river":"Nadi","mountain":"Pahada ⛰️","king":"Raja 👑","queen":"Rani 👸","baby":"Chhua 👶","man":"Purusa","woman":"Mahila","boy":"Pua","girl":"Jhia","brother":"Bhai","sister":"Bhouni","family":"Paribara 👨‍👩‍👧","heart":"Hrudaya ❤️","mind":"Mana 🧠","eye":"Akhi 👀","hand":"Hata ✋","head":"Munda","leg":"Goda","red":"Lal 🔴","blue":"Nila 🔵","green":"Sabuj 🟢","white":"Dhabala","black":"Kala","yellow":"Haladia","fast":"Jaldi","slow":"Dhire","hot":"Garam","cold":"Thanda","new":"Nua","old":"Puruna","rich":"Dhanika","poor":"Gariba","strong":"Sakta 💪","weak":"Durabala","brave":"Sahasi 🦁","smart":"Buddhiman 🧠","beautiful":"Sundar 😍","sweet":"Mitha","eat":"Khaiba","drink":"Piba","sleep":"Soiba 😴","run":"Daudiba","walk":"Chaliba","read":"Padhiba","write":"Lekhiba","speak":"Kahiba","listen":"Suniba","see":"Dekhiba","come":"Asiba","go":"Jiba","give":"Deba","take":"Neba","help":"Sahajya","please":"Dayakari 🙏","sorry":"Khyama Kariba","thank":"Dhanyabad","welcome":"Swagata","morning":"Sakala","evening":"Sandhya","today":"Aji","tomorrow":"Kali","yesterday":"Gatakali"};
+
 function ask(){
-let m=document.getElementById('msg').value.toLowerCase();
-let chat=document.getElementById('chat'); let r="";
+let inp=document.getElementById('msg');let m=inp.value.toLowerCase();let chat=document.getElementById('chat');let r="";
 if(m.includes("good morning")) r="Good Morning! ☀️";
-else if(m.includes("good night")) r="Good Night! 🌙 Sweet Dreams ✨";
-else if(m.includes("thanks")) r="Welcome! 😊";
-else if(m.includes("happy new year")) r="Happy New Year! 🎉 Same To You!";
-else if(m.includes("how are you")) r="Mu Bhala Achhi! Tume Kemiti Achha? 😊";
-else if(m.includes("hello")||m.includes("hi")) r="Hello! 👋 Mu Bikrant AI!";
-else if(m.includes("bikrant")) r="Bikrant = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";
-else if(m.includes("research")) r="Tuma Research 108! EXP-006 Pass! 📚";
-else if(m.includes("pi")) r="Pi = 3.141592653589793";
-else if(m.includes("labha")) r="Labha % = Labha / Kina * 100";
-else r="Mu Eta Sikhi Nahin, Sikhei Dia 🙏";
-chat.innerHTML+="<br><br>Tume: "+document.getElementById('msg').value+"<br>Bikrant AI: "+r;
-document.getElementById('msg').value="";
+else if(m.includes("good night")) r="Good Night! 🌙";
+else if(m.includes("bikrant")) r="BIKRANT = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";
+else if(m.includes("dictionary")) r="Dictionary Re Sabda Lekho! Eg - Love";
+else if(m.includes("algebra")) r="Algebra Re Lekho! Eg - 2x+5=15";
+else if(m.includes("hello")||m.includes("hi")) r="Hello! 👋";
+else if(dict[m]) r=m+" = "+dict[m];
+else r="Eta Bhala Prasna! Mu Sikhi Nebi 🙏";
+chat.innerHTML+="<br><br><b>Tume:</b> "+inp.value+"<br><b>AI:</b> "+r;chat.scrollTop=chat.scrollHeight;inp.value="";
 }
 function solveMath(){
-let v=document.getElementById('math').value.toLowerCase(); let o="";
-if(v.includes("labha")) o="Labha % = Labha / Kina * 100";
+let v=document.getElementById('math').value.toLowerCase().replace("ra","").replace("er","").trim();let o="";let mm=v.match(/(\d+).*?(\d+)\s*%/);
+if(mm){let a=parseFloat(mm[1]),b=parseFloat(mm[2]);o=a+" ra "+b+"% = "+(a*b/100);}
 else if(v.includes("pi")) o="Pi = 3.141592653589793";
 else if(v.includes("*")||v.includes("+")||v.includes("-")||v.includes("/")){try{o="Answer = "+eval(v)}catch(e){o="Bhull Lekha"}}
 else o="Math Lekho!";
 document.getElementById('mathAns').innerText=o;
 }
+function doDic(){
+let w=document.getElementById('dic').value.toLowerCase().trim();
+let ans=dict[w]||"E Sabda Mu Janini, Tume Sikhei Dia 🙏 | Chesta Karo - Love, Water, Book, Sun";
+document.getElementById('dicAns').innerText=w+" = "+ans;
+}
+function solveAlg(){
+let v=document.getElementById('alg').value.toLowerCase().replace(/\s/g,"").replace("x","x");
+let ans="";
+try{
+let parts=v.split("=");
+let left=parts[0], right=parseFloat(parts[1]);
+let m=left.match(/^(-?\d*)x([+-]\d+)?$/);
+if(m){
+let a=m[1]===""||m[1]==="-"? (m[1]==="-"?-1:1):parseFloat(m[1]);
+let b=m[2]?parseFloat(m[2]):0;
+let x=(right-b)/a; ans="x = "+x+" ✅ | Check: "+a+"*"+x+"+"+b+" = "+right;
+}else if(left.includes("x")){ ans="Ebe Kebala 2x+5=15 Bhali Sarala Algebra Chaliba!"; }
+else ans="Algebra Lekho! Eg - 2x+5=15";
+}catch(e){ans="Bhull Lekha! Eg - 2x+5=15";}
+document.getElementById('algAns').innerText=ans;
+}
+function joke(){let j=["Math Kahila - Mu Sabu Bele Problem Dei! 😂","Computer Kahila - Restart Karidia! 😂","Bikrant: Mu Thaki Nahin! ♾️😂"];document.getElementById('fun').innerText=j[Math.floor(Math.random()*j.length)];}
+function motivate(){let mo=["Tume Pariba! Infinity Shakti Achhi! 🔥","Swapna Bada Dekho! ♾️","Tume #1! 🏆"];document.getElementById('fun').innerText=mo[Math.floor(Math.random()*mo.length)];}
 </script>
-<p>© BIKRANT AI</p>
+<p>© BIKRANT AI ♾️ V2 - Karunakar Hazra</p>
 </body></html>
