@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIKRANT AI</title>
+<style>
+body{background:#000;color:#fff;text-align:center;font-family:Arial;padding:10px}
+.box{background:#111;border:2px solid #00ff88;border-radius:20px;padding:20px;margin:15px auto;max-width:480px}
+input{width:92%;padding:14px;border-radius:12px;border:none;font-size:16px}
+button{background:#00ff88;padding:14px;width:95%;border:none;border-radius:12px;font-weight:bold;font-size:17px;margin-top:8px}
+.chat{background:#222;border-radius:12px;padding:12px;text-align:left;min-height:120px;margin-top:10px}
+</style></head><body>
+<h1 style="color:#00ff88">🧠 BIKRANT AI</h1>
+<p>BUJHO • IDEA • KAM • RESEARCH • ACTION • NUA • TEST</p>
+<div class="box">
+<h2>💬 BIKRANT AI CHAT</h2>
+<div class="chat" id="chat">Bikrant AI: Namaskar! Mu Bikrant AI. Tume Kana Pachariba? 😊</div>
+<input id="msg" type="text" placeholder="Ethe Lekho... Good Morning">
+<button onclick="ask()">SEND</button>
+</div>
+<div class="box">
+<h2>🧮 BIKRANT MATH</h2>
+<input id="math" type="text" placeholder="Lekho - 45*2 , Labha % , Pi">
+<button onclick="solveMath()" style="background:#ffcc00">SOLVE</button>
+<div id="mathAns" style="color:#ffff00;margin-top:10px;font-size:19px"></div>
+</div>
+<div class="box">
+<h2>📚 RESEARCH</h2>
+<p>EXP-001 to EXP-006 - All Verified ✅</p>
+<p>Research - 108 | Coins - 3140 | Rank - #1 🏆</p>
+<button onclick="alert('EXP-007 Start!')">🚀 EXP-007 START</button>
+</div>
+<script>
+function ask(){
+let m=document.getElementById('msg').value.toLowerCase();
+let chat=document.getElementById('chat'); let r="";
+if(m.includes("good morning")) r="Good Morning! ☀️";
+else if(m.includes("good night")) r="Good Night! 🌙 Sweet Dreams ✨";
+else if(m.includes("thanks")) r="Welcome! 😊";
+else if(m.includes("happy new year")) r="Happy New Year! 🎉 Same To You!";
+else if(m.includes("how are you")) r="Mu Bhala Achhi! Tume Kemiti Achha? 😊";
+else if(m.includes("hello")||m.includes("hi")) r="Hello! 👋 Mu Bikrant AI!";
+else if(m.includes("bikrant")) r="Bikrant = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";
+else if(m.includes("research")) r="Tuma Research 108! EXP-006 Pass! 📚";
+else if(m.includes("pi")) r="Pi = 3.141592653589793";
+else if(m.includes("labha")) r="Labha % = Labha / Kina * 100";
+else r="Mu Eta Sikhi Nahin, Sikhei Dia 🙏";
+chat.innerHTML+="<br><br>Tume: "+document.getElementById('msg').value+"<br>Bikrant AI: "+r;
+document.getElementById('msg').value="";
+}
+function solveMath(){
+let v=document.getElementById('math').value.toLowerCase(); let o="";
+if(v.includes("labha")) o="Labha % = Labha / Kina * 100";
+else if(v.includes("pi")) o="Pi = 3.141592653589793";
+else if(v.includes("*")||v.includes("+")||v.includes("-")||v.includes("/")){try{o="Answer = "+eval(v)}catch(e){o="Bhull Lekha"}}
+else o="Math Lekho!";
+document.getElementById('mathAns').innerText=o;
+}
+</script>
+<p>© BIKRANT AI</p>
+</body></html>
