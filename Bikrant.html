@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BIKRANT AI ♾️ V3</title>
+<title>BIKRANT AI ♾️ REAL V4</title>
 <style>
 body{background:#000;color:#fff;text-align:center;font-family:Arial;padding:10px}
 .box{background:#111;border:2px solid #00ff88;border-radius:20px;padding:18px;margin:12px auto;max-width:540px}
@@ -9,12 +9,21 @@ button{background:#00ff88;padding:13px;width:95%;border:none;border-radius:12px;
 .chat{background:#222;border-radius:12px;padding:12px;text-align:left;min-height:120px;max-height:280px;overflow:auto}
 select{width:95%;padding:13px;border-radius:12px;font-size:16px}
 </style></head><body>
-<h1 style="color:#00ff88">🧠 BIKRANT AI ♾️ V3</h1>
-<p>CHAT • MATH • DICTIONARY • ALGEBRA • CALCULUS • GRAMMAR</p>
+<h1 style="color:#00ff88">🧠 BIKRANT AI ♾️ REAL</h1>
+<p>REAL AI • CHAT • MATH • DICTIONARY • ALGEBRA • CALCULUS • GRAMMAR</p>
+<p>⭐ Coins - ♾️ | Rank - #1 🏆</p>
 
-<div class="box"><h2>💬 CHAT</h2>
-<div class="chat" id="chat">Bikrant AI V3: Namaskar! Mu Ebe Calculus + Grammar Janichhi! 😊</div>
-<input id="msg" placeholder="Ethe Lekho..."><button onclick="ask()">SEND 🚀</button></div>
+<div class="box" style="border-color:#ff9900">
+<h2>🤖 REAL AI CHAT - GEMINI ♾️</h2>
+<div class="chat" id="realChat">Bikrant Real AI: Namaskar! Mu Ebe Real AI! Jaha Pachariba, Mu Kahibi! 😊<br><br>Key Deini Thile Tala Chhota AI Chaliba!</div>
+<input id="realMsg" placeholder="Jaha Pachariba Lekho... Story, Essay, Code...">
+<button onclick="realAI()" style="background:#ff9900">REAL AI KU PACHARO 🚀</button>
+<p style="font-size:12px;color:#aaa">Key Nahin Thile Bi Chhota AI Uttara Deba!</p>
+</div>
+
+<div class="box"><h2>💬 CHHOTA AI CHAT</h2>
+<div class="chat" id="chat">Bikrant AI: Namaskar!</div>
+<input id="msg" placeholder="Ethe Lekho..."><button onclick="ask()">SEND</button></div>
 
 <div class="box"><h2>🧮 MATH + %</h2>
 <input id="math" placeholder="200 ra 28% , 45*2"><button onclick="solveMath()" style="background:#ffcc00">SOLVE</button>
@@ -28,84 +37,50 @@ select{width:95%;padding:13px;border-radius:12px;font-size:16px}
 <input id="alg" placeholder="2x+5=15"><button onclick="solveAlg()" style="background:#00ccff">SOLVE ALGEBRA</button>
 <div id="algAns" style="color:#00ccff;margin-top:10px;font-size:19px;font-weight:bold"></div></div>
 
-<div class="box"><h2>∫ CALCULUS - INTEGRATION + DERIVATIVE</h2>
-<select id="calType"><option value="der">Derivative - d/dx</option><option value="int">Integration - ∫</option></select><br><br>
-<input id="cal" placeholder="Lekho - x^2 , x^3 , 3x^2 , 5x">
-<button onclick="solveCal()" style="background:#ff9900">SOLVE CALCULUS ∫</button>
-<div id="calAns" style="color:#ff9900;margin-top:10px;font-size:19px;font-weight:bold"></div>
-<p style="font-size:13px;color:#aaa">Udaharan: x^2 -> Derivative = 2x | Integration = x^3/3</p></div>
+<div class="box"><h2>∫ CALCULUS</h2>
+<select id="calType"><option value="der">Derivative</option><option value="int">Integration</option></select><br><br>
+<input id="cal" placeholder="x^2 , x^3 , 3x^2"><button onclick="solveCal()" style="background:#ff9900">SOLVE CALCULUS</button>
+<div id="calAns" style="color:#ff9900;margin-top:10px;font-size:19px;font-weight:bold"></div></div>
 
 <div class="box"><h2>📐 MATH FORMULA</h2>
-<select id="form" onchange="showForm()">
-<option value="">Formula Bacho...</option>
-<option value="area">Area - Circle / Square / Triangle</option>
-<option value="algebraF">Algebra Formula - (a+b)²</option>
-<option value="trig">Trigonometry Formula</option>
-<option value="profit">Labha / Loss %</option>
-<option value="speed">Speed / Distance / Time</option>
-<option value="si">Simple Interest / Compound Interest</option>
-<option value="volume">Volume - Cube / Cylinder</option>
-</select>
+<select id="form" onchange="showForm()"><option value="">Formula Bacho...</option><option value="area">Area</option><option value="algebraF">Algebra Formula</option><option value="trig">Trigonometry</option><option value="profit">Labha %</option><option value="speed">Speed</option><option value="si">Interest</option></select>
 <div id="formAns" style="color:#ffff00;margin-top:10px;font-size:17px;text-align:left"></div></div>
 
 <div class="box"><h2>✍️ ENGLISH GRAMMAR</h2>
-<select id="gram" onchange="showGram()">
-<option value="">Grammar Bacho...</option>
-<option value="tense">Tense - Present / Past / Future</option>
-<option value="voice">Active / Passive Voice</option>
-<option value="narration">Direct / Indirect Speech</option>
-<option value="article">A / An / The</option>
-<option value="preposition">Preposition - In / On / At</option>
-<option value="verb">Verb Forms - Go / Went / Gone</option>
-</select>
+<select id="gram" onchange="showGram()"><option value="">Grammar Bacho...</option><option value="tense">Tense</option><option value="voice">Active/Passive</option><option value="narration">Narration</option><option value="article">A/An/The</option><option value="preposition">Preposition</option><option value="verb">Verb Forms</option></select>
 <div id="gramAns" style="color:#00ff88;margin-top:10px;font-size:17px;text-align:left"></div>
-<input id="gramWord" placeholder="Verb Lekho - Go, Eat, Write"><button onclick="doVerb()" style="background:#00ccff">VERB FORM DEKHO</button>
+<input id="gramWord" placeholder="Verb - Go, Eat"><button onclick="doVerb()" style="background:#00ccff">VERB FORM</button>
 <div id="verbAns" style="color:#00ccff;margin-top:10px;font-size:18px;font-weight:bold"></div></div>
 
-<div class="box"><h2>📚 RESEARCH ♾️</h2><p>EXP-001 to EXP-999 ✅ | Rank #1 🏆</p><button onclick="alert('EXP-007 START! 🚀')">🚀 EXP-007 START</button></div>
+<div class="box"><h2>📚 RESEARCH ♾️</h2><p>EXP-001 to EXP-999 ✅</p><button onclick="alert('EXP-007 START! 🚀')">🚀 EXP-007 START</button></div>
 
 <script>
-let dict={"love":"Bhal Paiba ❤️","water":"Pani 💧","book":"Bahi 📚","sun":"Surjya ☀️","moon":"Chandra 🌙","friend":"Sanga","mother":"Maa ❤️","father":"Bapa","food":"Khaiba","house":"Ghara","school":"Bidyalaya","happy":"Khusi 😊","sad":"Dukhi","big":"Bada","small":"Chhota","dog":"Kukura","cat":"Bilei","tree":"Gachha","flower":"Phula","money":"Tanka","time":"Samaya","dream":"Swapna","life":"Jibana","world":"Duniya","rain":"Barsa","fire":"Nian","sky":"Akasa","sea":"Samudra","king":"Raja","heart":"Hrudaya","eye":"Akhi","hand":"Hata","red":"Lal","blue":"Nila","new":"Nua","old":"Puruna","eat":"Khaiba","drink":"Piba","sleep":"Soiba","read":"Padhiba","write":"Lekhiba","speak":"Kahiba","go":"Jiba","come":"Asiba","help":"Sahajya","please":"Dayakari","sorry":"Khyama","today":"Aji","tomorrow":"Kali"};
-let verbs={"go":"Go - Went - Gone (Jiba)","eat":"Eat - Ate - Eaten (Khaiba)","write":"Write - Wrote - Written (Lekhiba)","read":"Read - Read - Read (Padhiba)","speak":"Speak - Spoke - Spoken (Kahiba)","see":"See - Saw - Seen (Dekhiba)","come":"Come - Came - Come (Asiba)","give":"Give - Gave - Given (Deba)","take":"Take - Took - Taken (Neba)","do":"Do - Did - Done (Kariba)","make":"Make - Made - Made (Baneba)","run":"Run - Ran - Run (Daudiba)","sing":"Sing - Sang - Sung (Gaiba)","drink":"Drink - Drank - Drunk (Piba)","sleep":"Sleep - Slept - Slept (Soiba)","buy":"Buy - Bought - Bought (Kiniba)","teach":"Teach - Taught - Taught (Sikheiba)","think":"Think - Thought - Thought (Bhabiba)","bring":"Bring - Brought - Brought (Aniba)","catch":"Catch - Caught - Caught (Dhariba)"};
-function ask(){let inp=document.getElementById('msg');let m=inp.value.toLowerCase();let chat=document.getElementById('chat');let r="";
-if(m.includes("good morning"))r="Good Morning! ☀️";else if(m.includes("bikrant"))r="BIKRANT = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";
-else if(m.includes("integration"))r="∫ x^n dx = x^(n+1)/(n+1) + C";else if(m.includes("derivative"))r="d/dx x^n = n*x^(n-1)";
-else if(m.includes("grammar"))r="Grammar Tala Dekho! Tense, Voice, Narration Sabu Achhi!";else if(m.includes("formula"))r="Formula Tala Dekho! Area, Algebra, Trig Sabu Achhi!";
-else if(dict[m])r=m+" = "+dict[m];else if(verbs[m])r=verbs[m];else r="Bhala Prasna! Mu Sikhi Nebi 🙏";
-chat.innerHTML+="<br><br><b>Tume:</b> "+inp.value+"<br><b>AI:</b> "+r;chat.scrollTop=chat.scrollHeight;inp.value="";}
+let API_KEY="ETHE_TUMA_GEMINI_KEY_PASTE_KARO";
+let dict={"love":"Bhal Paiba ❤️","water":"Pani 💧","book":"Bahi 📚","sun":"Surjya ☀️","moon":"Chandra 🌙","friend":"Sanga","mother":"Maa ❤️","father":"Bapa","food":"Khaiba","house":"Ghara","school":"Bidyalaya","happy":"Khusi","sad":"Dukhi","big":"Bada","small":"Chhota","dog":"Kukura","cat":"Bilei","tree":"Gachha","money":"Tanka","time":"Samaya","dream":"Swapna","life":"Jibana","world":"Duniya","rain":"Barsa","fire":"Nian","sky":"Akasa","sea":"Samudra","king":"Raja","heart":"Hrudaya","eat":"Khaiba","drink":"Piba","sleep":"Soiba","read":"Padhiba","write":"Lekhiba","go":"Jiba","come":"Asiba","help":"Sahajya","today":"Aji","tomorrow":"Kali"};
+let verbs={"go":"Go - Went - Gone (Jiba)","eat":"Eat - Ate - Eaten (Khaiba)","write":"Write - Wrote - Written (Lekhiba)","read":"Read - Read - Read (Padhiba)","speak":"Speak - Spoke - Spoken (Kahiba)","see":"See - Saw - Seen (Dekhiba)","come":"Come - Came - Come (Asiba)","give":"Give - Gave - Given (Deba)","take":"Take - Took - Taken (Neba)","do":"Do - Did - Done (Kariba)","run":"Run - Ran - Run (Daudiba)","drink":"Drink - Drank - Drunk (Piba)","sleep":"Sleep - Slept - Slept (Soiba)"};
+
+async function realAI(){
+let inp=document.getElementById('realMsg');let q=inp.value;if(!q)return;
+let chat=document.getElementById('realChat');chat.innerHTML+="<br><br><b>Tume:</b> "+q+"<br><b>AI Bhabuchhi... ⏳</b>";chat.scrollTop=chat.scrollHeight;inp.value="";
+if(API_KEY==="ETHE_TUMA_GEMINI_KEY_PASTE_KARO"||API_KEY.length<10){
+chat.innerHTML+="<br><b>Real AI:</b> Key Deini! Ebe Chhota AI Kahuchhi - "+smallAnswer(q.toLowerCase());chat.scrollTop=chat.scrollHeight;return;}
+try{
+let res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key="+API_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:"Tume Bikrant AI, Odia + English mix re simple katha kaho. Prasna: "+q}]}]})});
+let data=await res.json();let ans=data.candidates[0].content.parts[0].text;
+chat.innerHTML+="<br><b>Real AI ♾️:</b> "+ans;chat.scrollTop=chat.scrollHeight;
+}catch(e){chat.innerHTML+="<br><b>Real AI:</b> Key Bhul / Net Nahin! Chhota AI: "+smallAnswer(q.toLowerCase());}
+}
+function smallAnswer(m){
+if(m.includes("good morning"))return "Good Morning! ☀️";if(m.includes("bikrant"))return "BIKRANT = Bujho, Idea, Kam, Research, Action, Nua, Test! 🔥";if(dict[m])return m+" = "+dict[m];return "Bhala Prasna! Key Dele Mu Au Bhal Kahibi 🙏";
+}
+function ask(){let inp=document.getElementById('msg');let m=inp.value.toLowerCase();let chat=document.getElementById('chat');let r=smallAnswer(m);if(m.includes("hello")||m.includes("hi"))r="Hello! 👋";chat.innerHTML+="<br><br><b>Tume:</b> "+inp.value+"<br><b>AI:</b> "+r;chat.scrollTop=chat.scrollHeight;inp.value="";}
 function solveMath(){let v=document.getElementById('math').value.toLowerCase().replace("ra","").trim();let o="";let mm=v.match(/(\d+).*?(\d+)\s*%/);if(mm){let a=parseFloat(mm[1]),b=parseFloat(mm[2]);o=a+" ra "+b+"% = "+(a*b/100);}else if(v.includes("pi"))o="Pi = 3.14159";else if(v.includes("*")||v.includes("+")||v.includes("-")||v.includes("/")){try{o="Answer = "+eval(v)}catch(e){o="Bhull Lekha"}}else o="Math Lekho!";document.getElementById('mathAns').innerText=o;}
 function doDic(){let w=document.getElementById('dic').value.toLowerCase().trim();document.getElementById('dicAns').innerText=w+" = "+(dict[w]||"Janini 🙏");}
 function solveAlg(){let v=document.getElementById('alg').value.toLowerCase().replace(/\s/g,"");let ans="";try{let p=v.split("=");let l=p[0],r=parseFloat(p[1]);let mm=l.match(/^(-?\d*)x([+-]\d+)?$/);if(mm){let a=mm[1]===""||mm[1]==="-"?(mm[1]==="-"?-1:1):parseFloat(mm[1]);let b=mm[2]?parseFloat(mm[2]):0;let x=(r-b)/a;ans="x = "+x+" ✅";}else ans="Eg - 2x+5=15";}catch(e){ans="Bhull Lekha";}document.getElementById('algAns').innerText=ans;}
-function solveCal(){
-let v=document.getElementById('cal').value.toLowerCase().replace(/\s/g,"");let type=document.getElementById('calType').value;let ans="";
-let m=v.match(/^(\d*)x\^(\d+)$/);
-if(m){let a=m[1]===""?1:parseFloat(m[1]);let n=parseInt(m[2]);
-if(type==="der"){ans="d/dx ("+v+") = "+(a*n)+"x^"+(n-1)+" ✅";}
-else{ans="∫ ("+v+") dx = "+a+"x^"+(n+1)+"/"+(n+1)+" + C ✅ = x^"+(n+1)+"/"+((n+1)/a)+" + C";}}
-else if(v.match(/^(\d*)x$/)){let a=v.replace("x","");a=a===""?1:parseFloat(a);if(type==="der")ans="d/dx ("+v+") = "+a+" ✅";else ans="∫ ("+v+") dx = "+a+"x²/2 + C ✅";}
-else if(v.match(/^\d+$/)){if(type==="der")ans="d/dx ("+v+") = 0 ✅ (Constant ra Derivative 0)";else ans="∫ ("+v+") dx = "+v+"x + C ✅";}
-else ans="Lekho - x^2 , x^3 , 3x^2 , 5x";
-document.getElementById('calAns').innerText=ans;}
-function showForm(){let f=document.getElementById('form').value;let o="";
-if(f==="area")o="🔵 Circle: πr²<br>⬛ Square: side²<br>🔺 Triangle: 1/2 × base × height<br>▭ Rectangle: L × B";
-if(f==="algebraF")o="(a+b)² = a²+2ab+b²<br>(a-b)² = a²-2ab+b²<br>a²-b² = (a+b)(a-b)<br>(a+b)³ = a³+3a²b+3ab²+b³";
-if(f==="trig")o="sin²θ + cos²θ = 1<br>tanθ = sinθ/cosθ<br>sin 30°=1/2, cos 60°=1/2<br>sin 45°=1/√2";
-if(f==="profit")o="Labha% = Labha/Kina×100<br>Loss% = Loss/Kina×100<br>Bikri = Kina + Labha<br>Kina = Bikri - Labha";
-if(f==="speed")o="Speed = Distance / Time<br>Distance = Speed × Time<br>Time = Distance / Speed";
-if(f==="si")o="SI = P×R×T/100<br>Amount = P + SI<br>CI = P(1+R/100)^T - P";
-if(f==="volume")o="Cube: side³<br>Cuboid: L×B×H<br>Cylinder: πr²h<br>Sphere: 4/3 πr³";
-document.getElementById('formAns').innerHTML=o;}
-function showGram(){let g=document.getElementById('gram').value;let o="";
-if(g==="tense")o="<b>Present:</b> I go / I am going / I have gone<br><b>Past:</b> I went / I was going / I had gone<br><b>Future:</b> I will go / I will be going / I will have gone";
-if(g==="voice")o="<b>Active:</b> Ram eats mango<br><b>Passive:</b> Mango is eaten by Ram<br><b>Rule:</b> Object + be + V3 + by + Subject";
-if(g==="narration")o="<b>Direct:</b> He said, 'I am happy'<br><b>Indirect:</b> He said that he was happy<br><b>said -> told, is -> was, am -> was</b>";
-if(g==="article")o="<b>A:</b> A boy, A book (Consonant)<br><b>An:</b> An apple, An hour (Vowel sound)<br><b>The:</b> The sun, The Ganga (Nirdista)";
-if(g==="preposition")o="<b>In:</b> In Daringbadi, In 2026<br><b>On:</b> On Monday, On table<br><b>At:</b> At 5 PM, At school";
-if(g==="verb")o="Go-Went-Gone, Eat-Ate-Eaten, Write-Wrote-Written<br>Tala Verb Lekho!";
-document.getElementById('gramAns').innerHTML=o;}
-function doVerb(){let w=document.getElementById('gramWord').value.toLowerCase().trim();document.getElementById('verbAns').innerText=verbs[w]||"E Verb Janini, Sikhei Dia 🙏";}
-function joke(){}
-function motivate(){}
+function solveCal(){let v=document.getElementById('cal').value.toLowerCase().replace(/\s/g,"");let type=document.getElementById('calType').value;let ans="";let m=v.match(/^(\d*)x\^(\d+)$/);if(m){let a=m[1]===""?1:parseFloat(m[1]);let n=parseInt(m[2]);if(type==="der")ans="d/dx ("+v+") = "+(a*n)+"x^"+(n-1)+" ✅";else ans="∫ ("+v+") dx = "+a+"x^"+(n+1)+"/"+(n+1)+" + C ✅";}else if(v.match(/^\d+$/)){if(type==="der")ans="d/dx = 0 ✅";else ans="∫ dx = "+v+"x + C ✅";}else ans="Lekho - x^2 , x^3";document.getElementById('calAns').innerText=ans;}
+function showForm(){let f=document.getElementById('form').value;let o="";if(f==="area")o="Circle: πr²<br>Square: side²<br>Triangle: 1/2×base×height";if(f==="algebraF")o="(a+b)²=a²+2ab+b²<br>(a-b)²=a²-2ab+b²<br>a²-b²=(a+b)(a-b)";if(f==="trig")o="sin²+cos²=1<br>tan=sin/cos";if(f==="profit")o="Labha%=Labha/Kina×100";if(f==="speed")o="Speed=Distance/Time";if(f==="si")o="SI=P×R×T/100";document.getElementById('formAns').innerHTML=o;}
+function showGram(){let g=document.getElementById('gram').value;let o="";if(g==="tense")o="Present: I go<br>Past: I went<br>Future: I will go";if(g==="voice")o="Active: Ram eats mango<br>Passive: Mango is eaten by Ram";if(g==="narration")o="Direct: He said, 'I am happy'<br>Indirect: He said that he was happy";if(g==="article")o="A boy, An apple, The sun";if(g==="preposition")o="In Daringbadi, On Monday, At 5 PM";if(g==="verb")o="Go-Went-Gone, Eat-Ate-Eaten";document.getElementById('gramAns').innerHTML=o;}
+function doVerb(){let w=document.getElementById('gramWord').value.toLowerCase().trim();document.getElementById('verbAns').innerText=verbs[w]||"Janini 🙏";}
 </script>
-<p>© BIKRANT AI ♾️ V3 - Karunakar Hazra</p>
+<p>© BIKRANT AI ♾️ REAL V4 - Karunakar Hazra</p>
 </body></html>
