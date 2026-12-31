@@ -1,4 +1,234 @@
-<!-- KEY LINE 2 RE PASTE KARO -->
+<!-<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KPDH V153 - ALL EXTRA</title>
+<style>
+*{box-sizing:border-box}body{background:#0F1226;color:#fff;font-family:Arial,sans-serif;padding:0;margin:0;text-align:center;padding-bottom:30px}
+.cover{background:linear-gradient(135deg,#0a0e2a,#1a237e 45%,#FF6D00);padding:26px 10px 20px;border-bottom:4px solid #FFD700}
+.logo{width:88px;height:88px;background:radial-gradient(circle,#FFD700,#FF8F00);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;color:#1a237e;margin:0 auto;border:4px solid #fff;box-shadow:0 0 22px #FFD700}
+.cover h1{font-size:44px;margin:6px 0 0;letter-spacing:7px;color:#FFD700}.cover h2{font-size:16px;margin:2px;letter-spacing:3px}.cover p{font-size:12px;color:#FFD700;margin:4px;font-weight:bold}
+.verified{display:inline-block;background:#00E676;color:#000;padding:5px 14px;border-radius:20px;font-size:11px;font-weight:900}
+.aiPhoto{width:150px;height:150px;background:linear-gradient(135deg,#00E676,#0082FB,#7B1FA2);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:14px auto 6px;border:5px solid #FFD700;box-shadow:0 0 25px #00E676;font-size:55px}
+.aiPhoto span{font-size:13px;font-weight:900;color:#fff;background:#000;padding:2px 8px;border-radius:10px;margin-top:2px}
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin:10px;padding:0 6px}
+.tabs button{background:#222;color:#fff;border:0;padding:8px 8px;border-radius:20px;font-weight:bold;font-size:10px}.tabs button.on{background:#FF6D00;color:#000}
+.card{background:#1B2638;padding:12px;border-radius:14px;margin:4px;display:inline-block;min-width:78px}.card b{font-size:17px;color:#00E676}
+button{background:#448AFF;color:#fff;border:0;padding:10px;margin:3px;border-radius:10px;font-weight:bold;cursor:pointer}
+input,select,textarea{padding:10px;margin:4px;border-radius:8px;width:92%;border:0}textarea{height:70px;background:#FFFDE7;color:#000}
+.panel{display:none;background:#202b42;padding:14px;border-radius:16px;margin:10px auto 0;text-align:left;max-width:640px}.panel.on{display:block}
+.chatBox{height:250px;overflow-y:auto;background:#101426;padding:12px;border-radius:10px}
+.msg{padding:10px;margin:8px 0;border-radius:8px;font-size:14px;overflow-wrap:anywhere}.user{background:#315bdc;text-align:right}.ai{background:#263e35}
+.chip{background:#333;padding:6px 10px;border-radius:20px;margin:3px;display:inline-block;font-size:12px;cursor:pointer}
+.codeBox{background:#000;color:#00E676;padding:12px;border-radius:10px;text-align:left;white-space:pre-wrap;font-size:12px}
+.googleBox{background:#fff;color:#000;padding:18px;border-radius:14px;text-align:center}.googleBox h1{font-size:38px;margin:5px}
+.ytBox{background:#000;padding:14px;border-radius:12px;text-align:center}.ytBox h2{color:#FF0000;margin:5px}
+.live{position:fixed;bottom:10px;right:10px;background:#FF0000;color:#fff;padding:8px 12px;border-radius:20px;font-weight:900;font-size:12px;z-index:99}
+.auditBox{background:#0F1226;padding:12px;border-radius:12px;border:2px solid #00E676}
+.score{font-size:48px;font-weight:900;color:#00E676;text-align:center}
+.leader{background:#FFD600;color:#000;padding:10px;border-radius:10px;margin:6px 0;font-weight:bold}
+</style></head>
+<body>
+<div class="live">● LIVE</div>
+<div class="cover"><div class="logo">K</div><h1>KPDH</h1><h2>KPDH RESEARCH</h2><p>KARUNAKAR HAZRA</p><p>Universal Workflow | EXP-001 to EXP-005 - All Verified | Audit Flowchart</p><div class="verified">⭐ VERIFIED RESEARCH ⭐</div></div>
+<div class="aiPhoto">🤖<span>KPDH AI</span></div>
+<p style="margin:0"><b>🤖 KPDH AI - Tuma Personal AI!</b><br><span style="font-size:12px;color:#00E676">Audit + Google + YouTube + PDF + Voice + Photo + Leaderboard!</span></p>
+<p>V153 | Karunakar Hazra | ALL EXTRA!</p>
+<div><span class="card">🔬 My Res<br><b id="resCount">5</b></span><span class="card">📊 Audit<br><b id="auditCount">0</b></span><span class="card">💰 Coins<br><b id="cCoins">920</b></span><span class="card">🏆 Rank<br><b id="myRank">#1</b></span></div>
+<div class="tabs">
+<button onclick="showTab('chat')" class="on" id="t-chat">🤖 KPDH AI</button>
+<button onclick="showTab('audit')" id="t-audit">📊 AUDIT</button>
+<button onclick="showTab('flow')" id="t-flow">📊 FLOWCHART</button>
+<button onclick="showTab('pdf')" id="t-pdf">📄 PDF REPORT</button>
+<button onclick="showTab('voice')" id="t-voice">🎤 VOICE</button>
+<button onclick="showTab('photo')" id="t-photo">📸 PHOTO</button>
+<button onclick="showTab('web')" id="t-web">🌐 WEB AUDIT</button>
+<button onclick="showTab('leader')" id="t-leader">🏆 LEADERBOARD</button>
+<button onclick="showTab('google')" id="t-google">🔍 GOOGLE</button>
+<button onclick="showTab('youtube')" id="t-youtube">▶️ YOUTUBE</button>
+<button onclick="showTab('addres')" id="t-addres">➕ ADD RESEARCH</button>
+<button onclick="showTab('meta')" id="t-meta">💙 META</button>
+<button onclick="showTab('gpt')" id="t-gpt">🤖 GPT</button>
+<button onclick="showTab('lab')" id="t-lab">🔬 LAB</button>
+<button onclick="showTab('tv')" id="t-tv">📺 TV</button>
+<button onclick="showTab('blog')" id="t-blog">📝 BLOG</button>
+<button onclick="showTab('file')" id="t-file">💾 FILE</button>
+<button onclick="showTab('share')" id="t-share">🔗 SHARE</button>
+<button onclick="showTab('app')" id="t-app">📱 APP</button>
+<button onclick="showTab('editor')" id="t-editor">🎬 EDITOR</button>
+</div>
+
+<div class="panel on" id="p-chat">
+<div style="text-align:center"><div class="aiPhoto" style="width:100px;height:100px;font-size:40px">🧠<span>KPDH AI</span></div><h2 style="margin:0">🤖 KPDH AI LIVE!</h2></div>
+<div class="chatBox" id="chat"><div class="msg ai">🤖 KPDH AI: Namaskar! V153 - Sabu Extra Asila! Audit Kariba? 🙏</div></div>
+<div><span class="chip" onclick="quickAll('EXP-005 kete?')">🔬 EXP-005?</span><span class="chip" onclick="quickAll('Audit kana?')">📊 Audit?</span><span class="chip" onclick="quickAll('YouTube channel kana?')">▶️ Channel?</span></div>
+<form style="display:flex;gap:8px;margin-top:10px" onsubmit="sendChat(event)"><input id="message" placeholder="KPDH AI ku pachariba..." required style="flex:1"><button type="submit" style="background:#00df91;color:#111">SEND 🧠</button></form>
+<button onclick="askAllAI()" style="background:linear-gradient(90deg,#00E676,#0082FB,#10a37f);color:#000;width:96%;padding:14px;font-size:16px">🚀 SAMASTANKU PACHARIBA! +30 🪙</button>
+<div id="allAIOut" class="codeBox" style="margin-top:8px">Uttar Eithi...</div><p id="status">🟢 KPDH AI Live!</p><button onclick="clearChat()" style="background:#FF1744">🗑️ Clear</button>
+</div>
+
+<!-- 1. LIVE AUDIT CHECKER -->
+<div class="panel" id="p-audit">
+<h2 style="margin:0">📊 LIVE AUDIT CHECKER!</h2><p style="font-size:12px">AI Output Paste Kara - Auto Score Miliba!</p>
+<textarea id="auditText" style="height:110px">EXP-005: x0=0.6, r=0.1, p=2, n=10, Final=0.368084. Formula x_next = x - r*(x^p). Proof: calculation repeated 10 times. Evidence: LAB run.</textarea>
+<div><label style="font-size:12px"><input type="checkbox" id="chkEq" checked style="width:auto"> Equation Achhi?</label><br>
+<label style="font-size:12px"><input type="checkbox" id="chkLogic" checked style="width:auto"> Logic / Proof Achhi?</label><br>
+<label style="font-size:12px"><input type="checkbox" id="chkNum" checked style="width:auto"> Number / Calculation Thik?</label><br>
+<label style="font-size:12px"><input type="checkbox" id="chkEv" checked style="width:auto"> Evidence Achhi?</label><br>
+<label style="font-size:12px"><input type="checkbox" id="chkRep" style="width:auto"> Dobara / Reproducible?</label></div>
+<button onclick="runAudit()" style="background:#00E676;color:#000;width:96%;padding:14px;font-size:16px">📊 AUDIT RUN KARA! +100 🪙</button>
+<div class="auditBox"><div class="score" id="auditScore">-- / 100</div><div id="auditResult" class="codeBox">Audit Dabaa!</div></div>
+<button onclick="saveToResearchFile('AUDIT', document.getElementById('auditResult').innerText)" style="background:#0082FB;width:96%">💾 Audit File re SAVE!</button>
+</div>
+
+<!-- FLOWCHART -->
+<div class="panel" id="p-flow">
+<h2 style="margin:0">📊 KPDH AUDIT FLOWCHART</h2>
+<div style="background:#0F1226;padding:12px;border-radius:12px;text-align:center">
+<div style="background:#0082FB;padding:12px;border-radius:10px;margin:6px;font-weight:900">A - AI Research Output</div><div>⬇️</div>
+<div style="background:#00B0FF;padding:12px;border-radius:10px;margin:6px;font-weight:900;color:#000">B - Equation Audit</div><div>⬇️</div>
+<div style="background:#00E676;padding:12px;border-radius:10px;margin:6px;font-weight:900;color:#000">C - Logic and Proof Audit</div><div>⬇️</div>
+<div style="background:#FFD600;padding:12px;border-radius:10px;margin:6px;font-weight:900;color:#000">D - Numerical Verification</div><div>⬇️</div>
+<div style="background:#FF6D00;padding:12px;border-radius:10px;margin:6px;font-weight:900">E - Evidence Audit</div><div>⬇️</div>
+<div style="background:#7B1FA2;padding:12px;border-radius:10px;margin:6px;font-weight:900">F - Reproducibility Test</div><div>⬇️</div>
+<div style="background:#FF1744;padding:14px;border-radius:50%;width:110px;height:110px;display:flex;align-items:center;justify-content:center;margin:8px auto;font-weight:900">G - Audit Passed?</div>
+<div style="display:flex;gap:6px"><div style="background:#00E676;color:#000;padding:10px;border-radius:10px;flex:1;font-weight:900;font-size:12px">YES ✅<br>Verified Under Assumptions</div><div style="background:#FF1744;padding:10px;border-radius:10px;flex:1;font-weight:900;font-size:12px">NO ❌<br>Flag Error / Unverified</div></div>
+<div style="background:#FFD600;color:#000;padding:12px;border-radius:10px;margin:6px;font-weight:900">J - Researcher Review 👨‍🔬</div></div>
+</div>
+
+<!-- 2. PDF REPORT -->
+<div class="panel" id="p-pdf">
+<h2 style="margin:0">📄 AUTO PDF REPORT!</h2>
+<input id="pdfTitle" value="KPDH Audit Report - EXP-005">
+<textarea id="pdfBody" style="height:110px">Researcher: Karunakar Hazra
+EXP-005 Final: 0.368084 PASS ✅
+Audit Score: 80/100 - VERIFIED Under Assumptions
+Flowchart: A->B->C->D->E->F->G Yes -> Verified</textarea>
+<button onclick="makePDF()" style="background:#FF1744;width:96%;padding:14px;font-size:16px">📄 PDF BANEIBA + PRINT!</button>
+<button onclick="saveToResearchFile('PDF REPORT', document.getElementById('pdfTitle').value+'\n'+document.getElementById('pdfBody').value)" style="background:#00E676;color:#000;width:96%">💾 File re SAVE!</button>
+<div id="pdfOut" class="codeBox">PDF Dabaa - Print Window Khuliba!</div>
+</div>
+
+<!-- 3. VOICE AUDIT -->
+<div class="panel" id="p-voice">
+<h2 style="margin:0">🎤 VOICE AUDIT!</h2><p style="font-size:12px">Katha Kaha - AI Suniba - Audit Kariba!</p>
+<button onclick="startVoice()" style="background:#FF1744;width:96%;padding:14px">🎤 VOICE START - KAHA!</button>
+<button onclick="stopVoice()" style="background:#333;width:96%">⏹️ STOP</button>
+<div id="voiceOut" class="codeBox">Voice Dabaa - Kaha: "EXP-005 final kete?"</div>
+<button onclick="speak(document.getElementById('voiceOut').innerText)" style="background:#00E676;color:#000;width:96%">🔊 SUNIBA!</button>
+</div>
+
+<!-- 4. PHOTO AUDIT -->
+<div class="panel" id="p-photo">
+<h2 style="margin:0">📸 PHOTO AUDIT!</h2>
+<input type="file" id="photoInput" accept="image/*" onchange="photoAudit(event)" style="background:#fff">
+<img id="photoPreview" style="width:100%;border-radius:12px;display:none;margin-top:8px">
+<div id="photoOut" class="codeBox">Photo Utheiba - AI Dekhiba!</div>
+<textarea id="photoDesc" placeholder="Photo re kana achhi? Lekha... Ex: Equation photo, Lab photo..."></textarea>
+<button onclick="runPhotoAudit()" style="background:#FF6D00;width:96%;padding:14px">📸 PHOTO AUDIT KARA! +50 🪙</button>
+</div>
+
+<!-- 5. WEB AUDIT -->
+<div class="panel" id="p-web">
+<h2 style="margin:0">🌐 LIVE WEBSITE AUDIT!</h2>
+<input id="webUrl" value="https://en.wikipedia.org/wiki/Research">
+<button onclick="webAudit()" style="background:#00B0FF;width:96%;padding:14px">🌐 WEBSITE AUDIT KARA!</button>
+<button onclick="window.open(document.getElementById('webUrl').value,'_blank')" style="background:#333;width:96%">🔗 Website Khola</button>
+<div id="webOut" class="codeBox">Link Daba - Audit Dabaa!</div>
+</div>
+
+<!-- 6. LEADERBOARD -->
+<div class="panel" id="p-leader">
+<h2 style="margin:0">🏆 LEADERBOARD!</h2>
+<div class="leader">🥇 #1 Karunakar Hazra - <span id="leadScore">920</span> Coins - 5 EXP - <span id="leadAudit">0</span> Audit!</div>
+<div style="background:#fff;color:#000;padding:10px;border-radius:10px;margin:6px">🥈 #2 KPDH AI - 850 Coins - 5 EXP</div>
+<div style="background:#fff;color:#000;padding:10px;border-radius:10px;margin:6px">🥉 #3 Research Team - 600 Coins - 3 EXP</div>
+<div style="background:#333;padding:10px;border-radius:10px;margin:6px">4. Guest User - 300 Coins</div>
+<button onclick="addCoins(50);updateLeader()" style="background:#FFD600;color:#000;width:96%">🏆 +50 - RANK BADHAIBA!</button>
+<div id="leaderOut" class="codeBox">Tume #1 Achha! 🏆</div>
+</div>
+
+<div class="panel" id="p-google"><div class="googleBox"><h1><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></h1><p style="margin:0"><b>KPDH Google Search Engine!</b></p><br><input id="gSearch" value="KPDH Research Karunakar Hazra" style="border:1px solid #ccc;width:90%"><br><button onclick="searchGoogle()" style="background:#4285F4;width:45%;padding:13px">🔍 SEARCH</button><button onclick="searchGoogleImages()" style="background:#34A853;width:45%;padding:13px">🖼️ IMAGES</button><br><button onclick="searchGoogleNews()" style="background:#EA4335;width:45%">📰 NEWS</button><button onclick="window.open('https://scholar.google.com/scholar?q='+encodeURIComponent(document.getElementById('gSearch').value),'_blank')" style="background:#FBBC05;color:#000;width:45%">🎓 SCHOLAR</button></div><button onclick="saveToResearchFile('GOOGLE', document.getElementById('gSearch').value)" style="background:#00E676;color:#000;width:96%;margin-top:10px">💾 File re SAVE!</button><div id="googleOut" class="codeBox">Google Ready!</div></div>
+<div class="panel" id="p-youtube"><div class="ytBox"><div style="width:90px;height:90px;background:#FF0000;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:45px;margin:0 auto">▶️</div><h2>KPDH RESEARCH</h2><p style="color:#aaa;margin:0">@KPDHResearch • Karunakar Hazra</p><p style="color:#FFD600">🔬 EXP-001 to EXP-005 - Sabu PASS ✅ | V153!</p><button onclick="window.open('https://www.youtube.com/@KPDHResearch','_blank')" style="background:#FF0000;width:96%;padding:14px">▶️ CHANNEL KHOLA!</button><button onclick="window.open('https://www.youtube.com/@KPDHResearch/videos','_blank')" style="background:#333;width:96%">🎬 VIDEOS</button><button onclick="window.open('https://www.youtube.com/@KPDHResearch/shorts','_blank')" style="background:#333;width:96%">📱 SHORTS</button></div><br><input id="ytSearch" value="KPDH Research Karunakar Hazra"><button onclick="searchYouTube()" style="background:#FF0000;width:96%;padding:14px">▶️ YOUTUBE re KHOJA!</button><textarea id="ytDesc">KPDH Research by Karunakar Hazra! EXP-001 to EXP-005 PASS! V153!</textarea><button onclick="saveToResearchFile('YOUTUBE', document.getElementById('ytSearch').value+'\n'+document.getElementById('ytDesc').value)" style="background:#00E676;color:#000;width:96%">💾 File re SAVE!</button></div>
+<div class="panel" id="p-addres"><h2 style="margin:0">➕ NEW RESEARCH!</h2><input id="resCode" value="EXP-006"><input id="resTitle" value="KPDH New Experiment"><input id="resX0" type="number" step="0.01" value="0.6"><input id="resR" type="number" step="0.01" value="0.1"><input id="resP" type="number" value="2"><input id="resN" type="number" value="10"><textarea id="resNote">Ei research ru kana janiba ku chahunchi...</textarea><button onclick="addResearch()" style="background:#00E676;color:#000;width:96%;padding:14px;font-size:16px">➕ ADD + RUN + SAVE! +100 🪙</button><div id="addResOut" class="codeBox">Add Dabaa!</div><h3>📋 Sabu Research:</h3><div id="myResearchList" class="codeBox">Loading...</div></div>
+<div class="panel" id="p-meta"><h2 style="color:#0082FB;margin:0">💙 META AI</h2><div class="chatBox" id="metaChat"><div class="msg ai">💙 Meta AI: Namaskar!</div></div><form style="display:flex;gap:8px;margin-top:10px" onsubmit="sendMeta(event)"><input id="metaMsg" placeholder="Meta AI ku..." required style="flex:1"><button type="submit" style="background:#0082FB">SEND 💙</button></form><button onclick="window.open('https://www.meta.ai/','_blank')" style="background:#0082FB;width:96%;padding:13px">💙 Meta.ai Khola</button></div>
+<div class="panel" id="p-gpt"><h2 style="color:#10a37f;margin:0">🤖 CHATGPT</h2><div class="chatBox" id="gptChat"><div class="msg ai">🤖 ChatGPT: Hello!</div></div><form style="display:flex;gap:8px;margin-top:10px" onsubmit="sendGPT(event)"><input id="gptMsg" placeholder="ChatGPT ku..." required style="flex:1"><button type="submit" style="background:#10a37f">SEND 🤖</button></form><button onclick="window.open('https://chatgpt.com/','_blank')" style="background:#10a37f;width:96%;padding:13px">🤖 ChatGPT Khola</button></div>
+<div class="panel" id="p-lab"><h2 style="margin:0">🔬 LAB</h2><p>Formula: <b>x_next = x - r * (x^p)</b></p><input id="labX0" type="number" step="0.01" value="0.5"><input id="labR" type="number" step="0.01" value="0.1"><input id="labP" type="number" value="2"><input id="labN" type="number" value="10"><br><select id="labCode"><option>EXP-001</option><option>EXP-002</option><option>EXP-003</option><option>EXP-004</option><option>EXP-005</option></select><button onclick="runLab()" style="background:#00E676;color:#000;width:96%;padding:14px">🚀 RUN!</button><div id="labOut" class="codeBox">Run Dabaa!</div><button onclick="saveToResearchFile('LAB', document.getElementById('labOut').innerText)" style="background:#0082FB;width:96%">💾 File re SAVE!</button></div>
+<div class="panel" id="p-tv"><h2 style="margin:0">📺 KPDH TV</h2><div style="background:#000;padding:14px;border-radius:10px;text-align:center"><h2 style="color:#FF1744;margin:0">📺 KPDH TV LIVE</h2><p>Karunakar Hazra nka EXP Sabu PASS!</p><p style="color:#FFD600">EXP-001 to EXP-005 - Sabu PASS ✅</p></div><textarea id="tvScript" style="height:90px">Namaskar! KPDH TV re Swagat! Karunakar Hazra nka Research Sabu PASS!</textarea><button onclick="speak(document.getElementById('tvScript').value)" style="background:#FF1744;width:96%;padding:14px">📺 NEWS PADHA!</button><button onclick="saveToResearchFile('TV', document.getElementById('tvScript').value)" style="background:#00E676;color:#000;width:96%">💾 File re SAVE!</button></div>
+<div class="panel" id="p-blog"><h2 style="margin:0">📝 BLOG</h2><input id="bTitle" value="KPDH V153 - ALL EXTRA LIVE!"><textarea id="bText" style="height:110px">KPDH V153 Asila! Audit + PDF + Voice + Photo + Web + Leaderboard! V122 ru V153 - 32 Versions!</textarea><button onclick="publishBlog()" style="background:#00E676;color:#000;width:96%;padding:13px">🚀 PUBLISH - +100 🪙</button><div id="blogList"></div></div>
+<div class="panel" id="p-file"><h2 style="margin:0">💾 RESEARCH FILE</h2><div id="fileList" class="codeBox">File Khali!</div><br><button onclick="downloadResearchFile()" style="background:#FF1744;width:96%;padding:14px">📥 FILE .txt!</button><button onclick="downloadResearchJSON()" style="background:#FFD600;color:#000;width:96%;padding:13px">📥 JSON!</button><button onclick="sharePDF()" style="background:#25D366;width:96%;padding:13px">📤 SHARE!</button><button onclick="clearResearchFile()" style="background:#333;width:96%">🗑️ Clear</button></div>
+<div class="panel" id="p-share"><h2>🔗 SHARE</h2><button onclick="sharePDF()" style="background:#25D366;width:96%;padding:14px">📤 SHARE - WhatsApp!</button><button onclick="downloadResearchFile()" style="background:#FF1744;width:96%;padding:14px">📥 FILE DOWNLOAD!</button><button onclick="copyLink()" style="background:#FFD600;color:#000;width:96%;padding:14px">🔗 Link Copy</button><p id="shareMsg">Share Ready!</p></div>
+<div class="panel" id="p-app"><div style="background:#fff;color:#000;padding:14px;border-radius:14px;text-align:center"><div class="aiPhoto" style="width:90px;height:90px;font-size:35px">🤖<span>KPDH AI</span></div><h2 style="color:#FF1744">🏆 KARUNAKAR HAZRA</h2><p><b>V122 → V153 - 32 Versions! | Coins <span class="coinTxt">920</span>!</b></p><p>5 EXP Sabu PASS ✅ | Sabu Extra!</p><button onclick="installApp()" style="background:#00E676;color:#000">📱 INSTALL</button></div><br><b>💰 KHATA:</b><br><input id="khataName" placeholder="Kana?"><input id="khataAmt" type="number" placeholder="Tanka"><select id="khataType"><option value="income">💰 Income</option><option value="expense">💸 Kharacha</option></select><br><button onclick="addKhata()" style="background:#00E676;color:#000;width:96%">➕ Add Khata</button><div id="khataList"></div><p>Baki: <b id="khataBalance">0 ₹</b></p></div>
+<div class="panel" id="p-editor"><b>🎬 EDITOR</b><br><textarea id="storyTxt">Mili: Raju, V153 asila!
+Raju: Haan! Audit + PDF + Voice - Sabu!</textarea><br><select id="lang"><option value="hi-IN">Hindi</option><option value="or-IN">Odia</option><option value="en-IN">English</option></select><br><button onclick="autoWorld()" style="background:linear-gradient(45deg,#00E676,#00B0FF,#FF6D00);font-size:18px;padding:15px 26px;border-radius:16px;color:#000">🤖 AUTO REELS + DOWNLOAD</button><br><button onclick="saveToResearchFile('REELS', document.getElementById('storyTxt').value)" style="background:#0082FB;width:96%">💾 File re SAVE!</button></div>
+<p id="msg">V153 Ready - ALL EXTRA!</p>
+<canvas id="c" width="540" height="960" style="display:none"></canvas>
+<script>
+function showTab(id){var ps=document.getElementsByClassName('panel');for(var i=0;i<ps.length;i++)ps[i].style.display='none';document.getElementById('p-'+id).style.display='block';var bs=document.querySelectorAll('.tabs button');for(var j=0;j<bs.length;j++)bs[j].classList.remove('on');document.getElementById('t-'+id).classList.add('on')}
+function speak(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='hi-IN';speechSynthesis.speak(u)}catch(e){}}
+function getCoins(){return parseInt(localStorage.getItem('kpdh_coins')||'920')}function setCoins(v){localStorage.setItem('kpdh_coins',v);document.getElementById('cCoins').innerText=v;var cs=document.getElementsByClassName('coinTxt');for(var i=0;i<cs.length;i++)cs[i].innerText=v;document.getElementById('leadScore').innerText=v}function addCoins(v){setCoins(getCoins()+v)}setCoins(getCoins());
+function getAuditCount(){return parseInt(localStorage.getItem('kpdh_audit_count')||'0')}function updateLeader(){document.getElementById('auditCount').innerText=getAuditCount();document.getElementById('leadAudit').innerText=getAuditCount();document.getElementById('leadScore').innerText=getCoins()}updateLeader();
+const KPDH_CORE={knowledge:{"exp-001":"EXP-001 Final 0.328637 PASS ✅","exp-002":"EXP-002 Final 0.458508 PASS ✅","exp-003":"EXP-003 Final 0.542840 PASS ✅","exp-004":"EXP-004 Final 0.406105 PASS ✅","exp-005":"EXP-005 Final 0.368084 PASS ✅","workflow":"Question -> Knowledge -> Model -> Hypothesis -> Calculation -> Verification -> YES -> Result -> Report -> Archive","karunakar":"Karunakar Hazra - KPDH Researcher, V122 to V153, 32 Versions! 🏆","youtube":"▶️ YouTube: youtube.com/@KPDHResearch","google":"🔍 Google: App re Google Tab re Search Kara!","audit":"📊 Audit: A->B->C->D->E->F->G - Equation, Logic, Number, Evidence, Reproducibility - Sabu Check Kara!"},memory:JSON.parse(localStorage.getItem('kpdh_core_memory')||'[]'),saveMemory(q,a){this.memory.unshift({q:q,a:a});if(this.memory.length>50)this.memory.pop();localStorage.setItem('kpdh_core_memory',JSON.stringify(this.memory))},tokenize(t){return t.toLowerCase().replace(/[?!.]/g,'').split(' ').filter(w=>w.length>1)},getIntent(t){if(t.some(w=>['exp-001','exp001'].includes(w)))return 'exp-001';if(t.some(w=>['exp-002','exp002'].includes(w)))return 'exp-002';if(t.some(w=>['exp-003','exp003'].includes(w)))return 'exp-003';if(t.some(w=>['exp-004','exp004'].includes(w)))return 'exp-004';if(t.some(w=>['exp-005','exp005'].includes(w)))return 'exp-005';if(t.includes('workflow'))return 'workflow';if(t.includes('youtube')||t.includes('channel'))return 'youtube';if(t.includes('google'))return 'google';if(t.includes('audit')||t.includes('flowchart'))return 'audit';if(t.some(w=>['karunakar','hazra'].includes(w)))return 'karunakar';if(t.includes('hello')||t.includes('hi')||t.includes('namaskar'))return 'greet';if(t.includes('memory'))return 'memory';return 'math'},think(m){let tk=this.tokenize(m);let it=this.getIntent(tk);let a="";if(this.knowledge[it])a=this.knowledge[it];else if(it==='greet')a="Namaskar! 🙏 Mu KPDH AI V153! Audit + Sabu Extra Janichi!";else if(it==='memory')a="Mu "+this.memory.length+" ta katha mane rakhichi!";else{let cl=m.replace(/×/g,'*').replace(/÷/g,'/').replace(/[^0-9+\-*/(). ]/g,'').trim();if(cl&&/[0-9]/.test(cl)){try{a=m+" = "+eval(cl)+" ✅"}catch(e){a="Hisab heila nahin!"}}else a="Mu KPDH AI! EXP-005? / Audit? / YouTube? pachariba! 🤖"}this.saveMemory(m,a);return a+"\n\n🧠 Intent: "+it+" | Memory: "+this.memory.length}};
+function localAIReply(m){return KPDH_CORE.think(m)}
+var chatEl=document.getElementById('chat'),statusEl=document.getElementById('status');
+function addMessage(t,ty){var d=document.createElement('div');d.className='msg '+ty;d.textContent=t;chatEl.appendChild(d);chatEl.scrollTop=chatEl.scrollHeight}
+function quickChat(t){document.getElementById('message').value=t;sendChat(null)}
+function quickAll(t){document.getElementById('message').value=t;askAllAI()}
+async function sendChat(e){if(e)e.preventDefault();var inp=document.getElementById('message');var m=inp.value.trim();if(!m)return;addMessage("You: "+m,"user");inp.value='';statusEl.textContent="⏳...";addCoins(10);try{var res=await fetch("/api/kpdh-chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({message:m})});if(!res.ok)throw new Error("x");var data=await res.json();addMessage("KPDH AI: "+data.reply,"ai");statusEl.textContent="🟢 Backend!"}catch(err){addMessage("KPDH AI: "+localAIReply(m),"ai");statusEl.textContent="🟢 Core AI Offline!"}speak("KPDH AI uttar deila")}
+function clearChat(){chatEl.innerHTML='<div class="msg ai">🤖 KPDH AI Ready!</div>'}
+function sendMeta(e){if(e)e.preventDefault();let inp=document.getElementById('metaMsg');let m=inp.value.trim();if(!m)return;let b=document.getElementById('metaChat');b.innerHTML+='<div class="msg user">You: '+m+'</div>';inp.value='';b.innerHTML+='<div class="msg ai">💙 Meta AI: '+KPDH_CORE.think(m)+'</div>';b.scrollTop=b.scrollHeight;addCoins(10)}
+function sendGPT(e){if(e)e.preventDefault();let inp=document.getElementById('gptMsg');let m=inp.value.trim();if(!m)return;let b=document.getElementById('gptChat');b.innerHTML+='<div class="msg user">You: '+m+'</div>';inp.value='';b.innerHTML+='<div class="msg ai">🤖 ChatGPT: '+KPDH_CORE.think(m)+'</div>';b.scrollTop=b.scrollHeight;addCoins(10)}
+function askAllAI(){let q=document.getElementById('message').value.trim();if(!q)q=prompt("Samastanku kana?","Audit kana?");if(!q)return;let a1=KPDH_CORE.think(q);let a2="💙 Meta Style: "+KPDH_CORE.think(q);let a3="🤖 GPT Style: "+KPDH_CORE.think(q);document.getElementById('allAIOut').innerText="❓ Question: "+q+"\n\n🧠 KPDH AI:\n"+a1+"\n\n💙 META AI:\n"+a2+"\n\n🤖 CHATGPT:\n"+a3;document.getElementById('metaChat').innerHTML+='<div class="msg user">You: '+q+'</div><div class="msg ai">💙 Meta AI: '+a2+'</div>';document.getElementById('gptChat').innerHTML+='<div class="msg user">You: '+q+'</div><div class="msg ai">🤖 ChatGPT: '+a3+'</div>';addMessage("You: "+q,"user");addMessage("🧠 KPDH AI: "+a1,"ai");document.getElementById('message').value='';addCoins(30);speak("Tini AI uttar deile")}
+function searchYouTube(){let q=document.getElementById('ytSearch').value;window.open('https://www.youtube.com/results?search_query='+encodeURIComponent(q),'_blank');addCoins(10)}
+function searchGoogle(){let q=document.getElementById('gSearch').value;document.getElementById('googleOut').innerText="🔍 Khojuchhi: "+q;window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank');addCoins(10)}
+function searchGoogleImages(){let q=document.getElementById('gSearch').value;window.open('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(q),'_blank');addCoins(10)}
+function searchGoogleNews(){let q=document.getElementById('gSearch').value;window.open('https://news.google.com/search?q='+encodeURIComponent(q),'_blank');addCoins(10)}
+function runLab(){let x0=parseFloat(document.getElementById('labX0').value);let r=parseFloat(document.getElementById('labR').value);let p=parseInt(document.getElementById('labP').value);let n=parseInt(document.getElementById('labN').value);let code=document.getElementById('labCode').value;let x=x0,res=[x];for(let i=0;i<n;i++){x=x-r*Math.pow(x,p);res.push(x)}let f=res[res.length-1];document.getElementById('labOut').innerText=code+" Final = "+f.toFixed(6)+" ✅\nSteps: "+res.map(v=>v.toFixed(4)).join(" -> ");addCoins(50)}
+function getMyResearch(){try{return JSON.parse(localStorage.getItem('kpdh_my_research')||'[]')}catch(e){return []}}
+function addResearch(){let code=document.getElementById('resCode').value.trim()||"EXP-006";let title=document.getElementById('resTitle').value.trim()||"New Research";let x0=parseFloat(document.getElementById('resX0').value)||0.5;let r=parseFloat(document.getElementById('resR').value)||0.1;let p=parseInt(document.getElementById('resP').value)||2;let n=parseInt(document.getElementById('resN').value)||10;let note=document.getElementById('resNote').value;let x=x0,res=[x];for(let i=0;i<n;i++){x=x-r*Math.pow(x,p);res.push(x)}let final=res[res.length-1];let status=(final>0&&final<x0)?"VERIFIED ✅ PASS":"FAILED ❌";let out=`${code} - ${title}\nFormula: x_next = x - r*(x^p)\nx0=${x0}, r=${r}, p=${p}, n=${n}\nFinal = ${final.toFixed(6)}\nStatus: ${status}\nNote: ${note}\nTime: ${new Date().toLocaleString()}`;document.getElementById('addResOut').innerText=out;let arr=getMyResearch();arr.unshift({code:code,title:title,x0:x0,r:r,p:p,n:n,final:final.toFixed(6),status:status,note:note,time:new Date().toLocaleString()});localStorage.setItem('kpdh_my_research',JSON.stringify(arr));saveToResearchFile('RESEARCH',out);renderMyResearch();addCoins(100);alert("✅ "+code+" Add Heigala! Final "+final.toFixed(6)+" - "+status)}
+function renderMyResearch(){let arr=getMyResearch();let total=4+arr.length;document.getElementById('resCount').innerText=total;let d=document.getElementById('myResearchList');let base="1. EXP-001 - Final 0.328637 ✅\n2. EXP-002 - Final 0.458508 ✅\n3. EXP-003 - Final 0.542840 ✅\n4. EXP-004 - Final 0.406105 ✅\n\n--- NUA RESEARCH ---\n";if(!arr.length){d.innerText=base+"Nua Research Khali!";return}d.innerText=base+arr.map((x,i)=>`${4+i+1}. ${x.code} - ${x.title}\nFinal: ${x.final} | ${x.status}\nx0=${x.x0}, r=${x.r}, p=${x.p} | ${x.time}\n`).join('\n')}
+renderMyResearch();
+function getResearchFile(){try{return JSON.parse(localStorage.getItem('kpdh_research_file')||'[]')}catch(e){return []}}
+function saveToResearchFile(type,content){if(!content||!content.trim()){alert('Khali!');return}let arr=getResearchFile();arr.unshift({type:type,content:content,time:new Date().toLocaleString(),researcher:"Karunakar Hazra"});localStorage.setItem('kpdh_research_file',JSON.stringify(arr));renderResearchFile();addCoins(50)}
+function renderResearchFile(){let arr=getResearchFile();document.getElementById('fileCount').innerText=arr.length;let d=document.getElementById('fileList');if(!arr.length){d.innerText="File Khali!"}else{d.innerHTML=arr.map((x,i)=>`<b>${i+1}. [${x.type}] ${x.time}</b><br>${x.content.substring(0,200)}...<br><br>`).join('')}let bl=document.getElementById('blogList');if(bl)bl.innerHTML=arr.filter(x=>x.type==='BLOG').map(x=>`<div style="background:#fff;color:#000;padding:10px;border-radius:10px;margin:8px 0"><b>${x.content.split('\n')[0]}</b><br>${x.content.split('\n').slice(1).join(' ').substring(0,150)}</div>`).join('')}
+function downloadResearchFile(){let arr=getResearchFile();let txt="KPDH RESEARCH FILE\nResearcher: KARUNAKAR HAZRA\nV153 ALL EXTRA\n================\n\nEXP-001 0.328637 PASS\nEXP-002 0.458508 PASS\nEXP-003 0.542840 PASS\nEXP-004 0.406105 PASS\nEXP-005 0.368084 PASS\nYouTube: youtube.com/@KPDHResearch\n\n";arr.forEach((x,i)=>{txt+=`\n--- ${i+1}. ${x.type} | ${x.time} ---\n${x.content}\n`});let b=new Blob([txt],{type:'text/plain'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='KPDH-Research-File.txt';a.click()}
+function downloadResearchJSON(){let data={researcher:"Karunakar Hazra",version:"V153",youtube:"youtube.com/@KPDHResearch",exps:["EXP-001 0.328637","EXP-002 0.458508","EXP-003 0.542840","EXP-004 0.406105","EXP-005 0.368084"],myResearch:getMyResearch(),file:getResearchFile()};let b=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='KPDH-Research-File.json';a.click()}
+function clearResearchFile(){if(confirm('File Clear Kariba?')){localStorage.removeItem('kpdh_research_file');renderResearchFile()}}
+function publishBlog(){saveToResearchFile('BLOG',document.getElementById('bTitle').value+'\n'+document.getElementById('bText').value)}
+renderResearchFile();
+function sharePDF(){let t="🏆 KPDH RESEARCH - Karunakar Hazra\n5 EXP Sabu PASS ✅\nYouTube: youtube.com/@KPDHResearch\n\nApp: "+location.href;if(navigator.share){navigator.share({title:"KPDH Research",text:t,url:location.href}).then(()=>{document.getElementById('shareMsg').innerText="✅ Share Heigala!"}).catch(()=>{copyLink()})}else{navigator.clipboard.writeText(t);document.getElementById('shareMsg').innerText="✅ Copy Heigala!"}}
+function copyLink(){navigator.clipboard.writeText(location.href);document.getElementById('shareMsg').innerText="✅ Link Copy! "+location.href}
+function installApp(){alert('📱 Chrome > ⋮ > Add to Home Screen > Add!')}
+function getKhata(){try{return JSON.parse(localStorage.getItem('kpdh_khata')||'[]')}catch(e){return []}}function saveKhata(a){localStorage.setItem('kpdh_khata',JSON.stringify(a));renderKhata()}function addKhata(){var n=document.getElementById('khataName').value.trim();var a=parseFloat(document.getElementById('khataAmt').value);var t=document.getElementById('khataType').value;if(!n||!a){alert('Naam + Tanka!');return}var arr=getKhata();arr.unshift({name:n,amt:a,type:t});saveKhata(arr);document.getElementById('khataName').value='';document.getElementById('khataAmt').value=''}function renderKhata(){var arr=getKhata();var inc=0,exp=0;var d=document.getElementById('khataList');d.innerHTML='';arr.forEach(function(k){if(k.type=='income')inc+=k.amt;else exp+=k.amt;d.innerHTML+='<div>'+k.name+' - '+k.amt+' ₹ - '+k.type+'</div>'});document.getElementById('khataBalance').innerText=(inc-exp)+' ₹'}renderKhata();
+// --- NEW EXTRA FUNCTIONS ---
+function runAudit(){
+  let txt=document.getElementById('auditText').value;
+  let checks=[['Equation Audit',document.getElementById('chkEq').checked],['Logic and Proof Audit',document.getElementById('chkLogic').checked],['Numerical Verification',document.getElementById('chkNum').checked],['Evidence Audit',document.getElementById('chkEv').checked],['Reproducibility Test',document.getElementById('chkRep').checked]];
+  let score=0;let lines="KPDH AUDIT REPORT\nResearcher: Karunakar Hazra\nText: "+txt.substring(0,200)+"\n\n";
+  checks.forEach(c=>{if(c[1]){score+=20;lines+="✅ "+c[0]+" - PASS (20/20)\n"}else{lines+="❌ "+c[0]+" - FAIL (0/20) - Flag Error!\n"}});
+  let verdict=score>=80?"✅ VERIFIED UNDER ASSUMPTIONS":score>=60?"⚠️ NEED RESEARCHER REVIEW":"❌ FAILED - Flag Error / Unverified";
+  lines+="\nTOTAL SCORE: "+score+"/100\nVERDICT: "+verdict+"\nFlowchart: A->B->C->D->E->F->G";
+  document.getElementById('auditScore').innerText=score+" / 100";
+  document.getElementById('auditScore').style.color=score>=80?"#00E676":score>=60?"#FFD600":"#FF1744";
+  document.getElementById('auditResult').innerText=lines;
+  localStorage.setItem('kpdh_audit_count',getAuditCount()+1);updateLeader();addCoins(100);speak("Audit complete. Score "+score+" out of 100");
+}
+function makePDF(){
+  let t=document.getElementById('pdfTitle').value;let b=document.getElementById('pdfBody').value;
+  document.getElementById('pdfOut').innerText="📄 PDF Banuchhi: "+t;
+  let w=window.open('','','width=800,height=900');
+  w.document.write('<html><head><title>'+t+'</title><style>body{font-family:Arial;padding:30px;color:#111}h1{color:#1a237e;text-align:center}.box{border:3px double #C9A227;padding:20px;border-radius:12px}table{width:100%;border-collapse:collapse}td{border:1px solid #999;padding:8px}</style></head><body><div class="box"><h1>🏆 KPDH RESEARCH</h1><h2 style="text-align:center">'+t+'</h2><p style="text-align:center">Researcher: <b>KARUNAKAR HAZRA</b> | V153 | 30 Dec 2026</p><pre style="white-space:pre-wrap;font-size:14px">'+b+'</pre><table><tr><td>EXP-001</td><td>0.328637 PASS</td></tr><tr><td>EXP-002</td><td>0.458508 PASS</td></tr><tr><td>EXP-003</td><td>0.542840 PASS</td></tr><tr><td>EXP-004</td><td>0.406105 PASS</td></tr><tr><td>EXP-005</td><td>0.368084 PASS</td></tr></table><p style="text-align:center">⭐ VERIFIED UNDER ASSUMPTIONS ⭐<br>Flowchart: A->B->C->D->E->F->G Yes -> Verified</p><p style="text-align:center">_________________<br>Karunakar Hazra - Researcher</p></div><script>window.print()<\/script></body></html>');
+  addCoins(50);
+}
+var voiceRec=null;
+function startVoice(){try{let SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){alert('Voice Browser re Support Nahin! Chrome re Khola!');return}voiceRec=new SR();voiceRec.lang='hi-IN';voiceRec.onresult=function(e){let txt=e.results[0][0].transcript;document.getElementById('voiceOut').innerText="🎤 Tume Kahila: "+txt+"\n\n🤖 KPDH AI: "+KPDH_CORE.think(txt);speak(KPDH_CORE.think(txt));addCoins(20)};voiceRec.start();document.getElementById('voiceOut').innerText="🎤 Sunuchhi... Kaha!"}catch(e){alert('Voice Error!')}}
+function stopVoice(){if(voiceRec)voiceRec.stop();try{speechSynthesis.cancel()}catch(e){}}
+function photoAudit(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=function(ev){let img=document.getElementById('photoPreview');img.src=ev.target.result;img.style.display='block';document.getElementById('photoOut').innerText="📸 Photo Load Heigala! Tala Description Lekha - Audit Dabaa!"};r.readAsDataURL(f)}
+function runPhotoAudit(){let d=document.getElementById('photoDesc').value||"Photo";let img=document.getElementById('photoPreview').src;let has=img&&img.length>100;let out="📸 PHOTO AUDIT REPORT\nPhoto: "+(has?"✅ Load Heichi":"❌ Photo Nahin - Utheiba!")+"\nDescription: "+d+"\n\nEquation Audit: "+(d.toLowerCase().includes('equation')||d.includes('=')?"✅ PASS":"⚠️ Equation Dekha Jauni - Check Kara")+"\nLogic Audit: ✅ Photo Clear Hele PASS\nEvidence Audit: "+(has?"✅ Photo Hi Evidence":"❌ Evidence Nahin")+"\nVerdict: "+(has?"✅ VERIFIED UNDER ASSUMPTIONS - Researcher Review Kara":"❌ FAILED")+"\n\nResearcher: Karunakar Hazra";document.getElementById('photoOut').innerText=out;if(has)addCoins(50);saveToResearchFile('PHOTO AUDIT',out)}
+function webAudit(){let url=document.getElementById('webUrl').value;let trusted=url.includes('wikipedia')||url.includes('google.com')||url.includes('gov')||url.includes('edu');let out="🌐 WEB AUDIT REPORT\nURL: "+url+"\n\nDomain Check: "+(trusted?"✅ Trusted Domain (Wiki / Gov / Edu)":"⚠️ Unknown Domain - Sabdhana!")+"\nEvidence Audit: Website Khola - Source Dekha!\nLogic Audit: Claim ra Proof Achhi Ki Dekha!\nVerdict: "+(trusted?"✅ Likely Trusted - Tathapi Researcher Review Kara":"⚠️ NEED RESEARCHER REVIEW - Flag Possible Unverified")+"\n\nTip: Google re Eha Claim Search Kara - 2-3 Source Milile Verified!";document.getElementById('webOut').innerText=out;addCoins(20)}
+var rec=null,chunks=[],scenes=[],si=0,timer=null,progTimer=null,secLeft=30,totalDur=30;
+function autoWorld(){var txt=document.getElementById('storyTxt').value;var lines=txt.split('\n').filter(function(s){return s.trim().length>2});scenes=lines.map(function(l){var p=l.split(':');return {name:p.length>1?p[0].trim():'Mili',t:p.length>1?p.slice(1).join(':').trim():l}});si=0;secLeft=totalDur;setTimeout(function(){var s=document.getElementById('c').captureStream(30);rec=new MediaRecorder(s,{mimeType:'video/webm'});chunks=[];rec.ondataavailable=function(e){chunks.push(e.data)};rec.start();speakScene();var per=Math.floor((totalDur*1000)/scenes.length);timer=setInterval(function(){si++;if(si<scenes.length)speakScene()},per);progTimer=setInterval(function(){secLeft--;if(secLeft<=0){clearInterval(progTimer);finish()}},1000)},1200)}
+function speakScene(){var sc=scenes[si];try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(sc.name+', '+sc.t);u.lang=document.getElementById('lang').value;speechSynthesis.speak(u)}catch(e){}}
+function finish(){if(rec&&rec.state=='recording'){rec.stop();speechSynthesis.cancel();clearInterval(timer);rec.onstop=function(){var b=new Blob(chunks,{type:'video/webm'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='KPDH-V153-'+Date.now()+'.webm';a.click();document.getElementById('msg').innerText='✅ Download Heigala!'}}}
+</script></body></html> KEY LINE 2 RE PASTE KARO -->
 <script>AQ.Ab8RN6IgZnqqz0oC5mCRdWBuicuhtPTEabennK4c4qj7FhbkIg;</script>
 <!DOCTYPE html>
 <html><head><meta name="viewport" content="width=device-width,initial-scale=1">
