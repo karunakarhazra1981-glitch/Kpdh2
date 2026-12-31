@@ -1,0 +1,16 @@
+// MATH FIX - ask() Bhitare Eta Badalo
+function ask(){
+  let inp=document.getElementById("q");
+  let q0=inp.value.trim();
+  // FIX: x -> * , ÷ -> / , X -> *
+  let q = q0.toLowerCase().replace(/x/g,"*").replace(/×/g,"*").replace(/÷/g,"/");
+  if(!q) return;
+  add("You: "+q0,"u"); inp.value="";
+  // ... baki code same ...
+  try{
+    if(/^[0-9+\-*/().% ]+$/.test(q)){
+      add("📐 "+q0+" = "+eval(q)+" ✅ Verified","a");
+      return;
+    }
+  }catch(e){}
+}
