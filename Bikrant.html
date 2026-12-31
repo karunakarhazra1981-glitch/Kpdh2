@@ -25,31 +25,4 @@ img{max-width:100%;border-radius:12px;margin-top:10px}
 <div class="box">
 <input id="q" placeholder="Question lekho...">
 <br><br>
-<button onclick="ask()">Ask AI</button>
-<button onclick="document.getElementById('pic').click()">📸 PHOTO</button>
-<input type="file" id="pic" accept="image/*" hidden onchange="showPic(event)">
-<img id="preview">
-<p id="ans"></p>
-</div>
-
-<p>© BIKRANT AI — Verified Knowledge Engine</p>
-
-<script>
-const API_KEY = "PASTE_YOUR_GEMINI_API_KEY_HERE";
-function showPic(e){
-let f=e.target.files[0];
-if(f) document.getElementById("preview").src=URL.createObjectURL(f);
-}
-async function ask(){
-let q=document.getElementById("q").value;
-if(!q) return alert("Question lekho!");
-document.getElementById("ans").innerText="Bhabuchhi...";
-try{
-let r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key="+API_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:q}]}]})});
-let d=await r.json();
-document.getElementById("ans").innerText=d.candidates[0].content.parts[0].text;
-}catch(e){document.getElementById("ans").innerText="Error! Key check karo."}
-}
-</script>
-</body>
-</html>
+<button
