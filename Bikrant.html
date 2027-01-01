@@ -1,5 +1,21 @@
-<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width, initial-scale=1"><title>BIKRANT AI</title><style>body{background:#0b1220;color:#fff;font-family:Arial;padding:15px;text-align:center}.box{background:#1e293b;padding:15px;border-radius:16px;margin:12px 0;text-align:left}button{background:#22c55e;color:#fff;border:none;padding:10px 16px;border-radius:10px;margin:4px}input{width:92%;padding:11px;border-radius:10px;border:none}img{max-width:100%;border-radius:12px}</style></head><body><h1>🤖 BIKRANT AI</h1><p>V155 Final</p><div class="box"><h2>🧠 STAGE 3 - AI Thinking</h2><p>1. Question Debo</p><p>2. AI Plan Kariba</p><p>3. Math + Research Hisab Kariba</p><p>4. Verification Check Kariba</p><p>5. ✅ Verified Answer Miliba</p></div><div class="box"><input id="q" placeholder="Question lekho..."><br><br><button onclick="ask()">Ask AI</button><button onclick="document.getElementById('pic').click()">📸 PHOTO</button><input type="file" id="pic" accept="image/*" hidden onchange="showPic(event)"><img id="preview"><p id="ans"></p></div><p>© BIKRANT AI</p><script>
-const API_KEY="PASTE_KEY_HERE";
-function showPic(e){let f=e.target.files[0];if(f)document.getElementById("preview").src=URL.createObjectURL(f)}
-async function ask(){let q=document.getElementById("q").value;if(!q)return alert("Question lekho!");document.getElementById("ans").innerText="Bhabuchhi...";try{let r=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="+API_KEY,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:q}]}]})});let d=await r.json();if(d.error){document.getElementById("ans").innerText="Google: "+d.error.message;return;}document.getElementById("ans").innerText=d.candidates[0].content.parts[0].text}catch(e){document.getElementById("ans").innerText="Error: "+e.message}}
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bikrant AI</title><style>body{font-family:sans-serif;background:#0f172a;color:#fff;padding:12px}h1{color:#facc15;text-align:center}.box{background:#1e293b;padding:12px;border-radius:12px}input{width:70%;padding:10px;border-radius:8px;border:none}button{background:#22c55e;color:#fff;border:none;padding:10px 14px;border-radius:8px}#chat{margin-top:10px}.u{background:#334155;padding:8px;border-radius:8px;margin:5px}.a{background:#065f46;padding:8px;border-radius:8px;margin:5px}input,textarea{width:100%;margin:4px 0;padding:8px;border-radius:8px;border:none;box-sizing:border-box}</style></head><body>
+<h1>🧠 BIKRANT AI</h1><p style="text-align:center">Manisa Chhota • Brahmanda Bada</p>
+<div class="box"><div id="chat"></div><input id="q" placeholder="23+45 / integration x^2 / derivative x^3"><button onclick="ask()">Send</button></div>
+<div class="box" style="margin-top:10px"><b>📒 Dairy 2027</b>
+<input id="dName" placeholder="Nama"><input id="dDate" type="date"><input id="dMonth" placeholder="Month"><input id="dAddr" placeholder="Address"><input id="dMob" placeholder="Mobile Number"><textarea id="dNote" placeholder="Aji kana heila?"></textarea><button onclick="saveDairy()">Save Dairy</button><div id="dList"></div></div>
+<script>
+function add(t,c){let d=document.createElement("div");d.className=c;d.innerText=t;document.getElementById("chat").appendChild(d);}
+function ask(){
+let inp=document.getElementById("q");let q0=inp.value.trim();if(!q0)return;add("You: "+q0,"u");inp.value="";
+let q=q0.toLowerCase().replace(/×/g,"*").replace(/✕/g,"*").replace(/x/g,"*").replace(/÷/g,"/").replace(/,/g,"");
+if(q.includes("kpdh")){add("🙏 KPDH - Karunakar nka AI, Baisinga ru!","a");return;}
+if(q.includes("integration")){let n=q.match(/\d+/g);if(n){let p=parseInt(n[0]);add("∫ x^"+p+" dx = x^"+(p+1)+"/"+(p+1)+" + C ✅","a");return;}}
+if(q.includes("derivative")){let n=q.match(/\d+/g);if(n){let p=parseInt(n[0]);add("d/dx x^"+p+" = "+p+"x^"+(p-1)+" ✅","a");return;}}
+try{if(/^[0-9+\-*/().% ]+$/.test(q)){add("📐 "+q0+" = "+eval(q)+" ✅ Verified","a");return;}}catch(e){}
+if(q.includes("tume kie")){add("🗣️ Mu Bikrant AI - Karunakar nka AI.","a");return;}
+add("🤔 Eta Mu Sikhiba!","a");
+}
+function saveDairy(){let d={name:dName.value,date:dDate.value,month:dMonth.value,addr:dAddr.value,mob:dMob.value,note:dNote.value};let all=JSON.parse(localStorage.getItem("dairy")||"[]");all.push(d);localStorage.setItem("dairy",JSON.stringify(all));alert("Dairy Save Hoigala ✅");showDairy();}
+function showDairy(){let all=JSON.parse(localStorage.getItem("dairy")||"[]");dList.innerHTML=all.map(x=>`<div style="border-bottom:1px solid #555;padding:6px"><b>${x.date} - ${x.name}</b><br>${x.addr} • ${x.mob}<br>${x.note}</div>`).join("");}
+showDairy();
 </script></body></html>
