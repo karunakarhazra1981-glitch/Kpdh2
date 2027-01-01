@@ -1,0 +1,8 @@
+if(q.includes("integration")){
+  let n=q.match(/\d+/g);
+  if(n){let p=parseInt(n[0]); add("∫ x^"+p+" dx = x^"+(p+1)+"/"+(p+1)+" + C ✅","a"); return;}
+}
+if(q.includes("derivative")){
+  let n=q.match(/\d+/g);
+  if(n){let p=parseInt(n[0]); add("d/dx x^"+p+" = "+p+"x^"+(p-1)+" ✅","a"); return;}
+}
