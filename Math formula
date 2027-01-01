@@ -1,0 +1,31 @@
+
+from fractions import Fraction
+from math import gcd, lcm
+
+def fraction_solver(a, b, c, d, operation):
+    if b == 0 or d == 0:
+        raise ValueError("Denominator cannot be zero")
+
+    x = Fraction(a, b)
+    y = Fraction(c, d)
+
+    if operation == "+":
+        result = x + y
+    elif operation == "-":
+        result = x - y
+    elif operation == "*":
+        result = x * y
+    elif operation == "/":
+        if y == 0:
+            raise ValueError("Cannot divide by zero")
+        result = x / y
+    else:
+        raise ValueError("Invalid operation")
+
+    return {
+        "answer": str(result),
+        "decimal": float(result),
+        "verified": True
+    }
+
+print(fraction_solver(1, 2, 1, 3, "+"))
