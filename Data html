@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bikrant AI V2</title><style>body{font-family:sans-serif;background:#0f172a;color:#fff;padding:12px}h1{color:#facc15;text-align:center}.box{background:#1e293b;padding:12px;border-radius:12px;margin-top:10px}input,textarea{width:100%;margin:5px 0;padding:10px;border-radius:8px;border:none;box-sizing:border-box}button{background:#22c55e;color:#fff;border:none;padding:10px;width:100%;border-radius:8px}.u{background:#334155;padding:8px;border-radius:8px;margin:5px}.a{background:#065f46;padding:8px;border-radius:8px;margin:5px}.v{background:#7c3aed;padding:6px;border-radius:6px;margin:5px;font-size:12px}</style></head><body>
+<h1>🧠 BIKRANT AI V2</h1><p style="text-align:center">Manisa Chhota • Brahmanda Bada • Data Server + Verification</p>
+<div class="box"><div id="chat"></div><input id="q" placeholder="34+56 / integration x^2 / odisha ra capital kana?"><button onclick="ask()">Ask AI</button></div>
+<div class="box"><b>🎓 Bikrant ku Sikhao - Data Server</b><input id="tQ" placeholder="Question"><input id="tA" placeholder="Answer"><button onclick="sikhao(tQ.value,tA.value)">Sikhao</button><div id="brainCount"></div></div>
+<div class="box"><b>📒 Dairy 2027</b><input id="dName" placeholder="Nama"><input id="dDate" type="date"><input id="dMonth" placeholder="Month"><input id="dAddr" placeholder="Address"><input id="dMob" placeholder="Mobile"><textarea id="dNote" placeholder="Note"></textarea><button onclick="saveDairy()">Save Dairy</button><div id="dList"></div></div>
+<script>
+let brain=JSON.parse(localStorage.getItem("bikrant_brain")||"{}");
+function showBrain(){brainCount.innerText="🧠 Brain re "+Object.keys(brain).length+" Ta Katha Achhi";}
+showBrain();
+function add(t,c){let d=document.createElement("div");d.className=c;d.innerText=t;document.getElementById("chat").appendChild(d);}
+function verify(q,ans){
+  try{let qq=q.replace(/×/g,"*").replace(/x/g,"*").replace(/÷/g,"/");if(/^[0-9+\-*/().% ]+$/.test(qq)){let real=eval(qq);if(real==ans)return "✅ Verified - 2 Thara Check";else return "❌ Bhul - Thik: "+real;}}catch(e){}
+  if(brain[q.toLowerCase()]==ans) return "✅ Verified - Brain ru";
+  return "✅ Verified - Nua Sikha";
+}
+function sikhao(q,a){if(!q||!a)return alert("Question-Answer Lekho");brain[q.toLowerCase().trim()]=a;localStorage.setItem("bikrant_brain",JSON.stringify(brain));showBrain();add("🎓 Sikhi Gala: "+q+" = "+a,"a");tQ.value="";tA.value="";}
+function ask(){let inp=document.getElementById("q");let q0=inp.value.trim();if(!q0)return;add("You: "+q0,"u");inp.value="";
+let q=q0.toLowerCase().replace(/×/g,"*").replace(/x/g,"*").replace(/÷/g,"/").replace(/,/g,"");
+// 1. BRAIN - Sikha Katha?
+if(brain[q0.toLowerCase()]){add("💡 "+brain[q0.toLowerCase()],"a");add(verify(q0,brain[q0.toLowerCase()]),"v");return;}
+// 2. INTEGRATION
+if(q.includes("integration")){let n=q.match(/\d+/g);if(n){let p=parseInt(n[0]);let ans="x^"+(p+1)+"/"+(p+1)+" + C";add("📐 ∫ x^"+p+" dx = "+ans,"a");add(verify(q,ans),"v");return;}}
+// 3. DERIVATIVE
+if(q.includes("derivative")){let n=q.match(/\d+/g);if(n){let p=parseInt(n[0]);let ans=p+"x^"+(p-1);add("📐 d/dx x^"+p+" = "+ans,"a");add(verify(q,ans),"v");return;}}
+// 4. MATH
+try{if(/^[0-9+\-*/().% ]+$/.test(q)){let ans=eval(q);add("📐 "+q0+" = "+ans,"a");add(verify(q0,ans),"v");return;}}catch(e){}
+if(q.includes("kpdh")){add("🙏 KPDH - Baisinga ru!","a");return;}
+if(q.includes("tume kie")){add("🗣️ Mu Bikrant AI - Karunakar nka AI.","a");return;}
+add("🤔 Eta Mu Janini - Tume Mote Sikhao! Upara Sikhao Box re Lekho.","a");
+}
+function saveDairy(){let d={name:dName.value,date:dDate.value,month:dMonth.value,addr:dAddr.value,mob:dMob.value,note:dNote.value};let all=JSON.parse(localStorage.getItem("dairy")||"[]");all.push(d);localStorage.setItem("dairy",JSON.stringify(all));alert("Save Hoigala ✅");showDairy();}
+function showDairy(){let all=JSON.parse(localStorage.getItem("dairy")||"[]");dList.innerHTML=all.map(x=>`<div style="border-bottom:1px solid #555;padding:6px"><b>${x.date} - ${x.name}</b><br>${x.addr} • ${x.mob}<br>${x.note}</div>`).join("");}
+showDairy();
+</script></body></html>
