@@ -1,0 +1,14 @@
+// ask() ra try block upare eta jodo
+if(q.includes("integration") || q.includes("integrate")){
+  let n = q.match(/\d+/g);
+  // x^2 ra integration = x^3/3
+  if(n){ let p = parseInt(n[0]);
+    add("∫ x^"+p+" dx = x^"+(p+1)+"/"+(p+1)+" + C ✅","a"); return;
+  }
+}
+if(q.includes("derivative") || q.includes("d/dx")){
+  let n = q.match(/\d+/g);
+  if(n){ let p = parseInt(n[0]);
+    add("d/dx x^"+p+" = "+p+"x^"+(p-1)+" ✅","a"); return;
+  }
+}
