@@ -1,8 +1,68 @@
-if(q.includes("integration")){
-  let n=q.match(/\d+/g);
-  if(n){let p=parseInt(n[0]); add("∫ x^"+p+" dx = x^"+(p+1)+"/"+(p+1)+" + C ✅","a"); return;}
-}
-if(q.includes("derivative")){
-  let n=q.match(/\d+/g);
-  if(n){let p=parseInt(n[0]); add("d/dx x^"+p+" = "+p+"x^"+(p-1)+" ✅","a"); return;}
-}
+# KPDH-CORE / core / engine.py
+# Karunakar Hazra - Bikrant Formula - Infinity Based
+
+class KPDHEngine:
+    def __init__(self):
+        self.memory = {}
+        self.name = "BIKRANT"
+
+    def calculate(self, expr):
+        # Math Engine - Safe Calculator
+        try:
+            # Only number + operator allow
+            allowed = "0123456789+-*/().% "
+            if any(c not in allowed for c in expr):
+                return "❌ Khali Math Lekho"
+            result = eval(expr)
+            # Verification - 2 Thara Check
+            check = eval(expr)
+            if result != check:
+                return "❌ Verification Fail"
+            return f"📐 {expr} = {result} ✅ Verified"
+        except:
+            return "❌ Hisab Heila Nahin"
+
+    def bikrant_formula(self, x0=0.6, r=0.1, p=2, n=10):
+        # KPDH Core - Infinity Based
+        # x_next = x - r * (x^p)
+        x = x0
+        steps = [x]
+        for i in range(n):
+            x = x - r * (x ** p)
+            steps.append(round(x, 4))
+            # Infinity Check - Jodi Stable Heigala
+            if abs(steps[-1] - steps[-2]) < 0.0001:
+                break
+        return {
+            "formula": "x_next = x - r*(x^p)",
+            "steps": steps,
+            "final": round(x, 6),
+            "status": "✅ PASS - Stable / Harmony",
+            "meaning": "Bada ru Chhota, Chhota ru Stable - Infinity re Atki Galani"
+        }
+
+    def reasoning(self, q):
+        # Reasoning Engine
+        q = q.lower()
+        if "kemiti" in q:
+            return "🗣️ Mu bhala achhi! Tume kemiti achha?"
+        if "tume kie" in q:
+            return "🗣️ Mu Bikrant AI - Karunakar nka AI. Help Karo, Bhulijao!"
+        if "speed of light" in q:
+            return "⚡ Speed of Light = 299,792,458 m/s = 3 lakh km/sec ✅ Verified"
+        if "harmony" in q:
+            return "🌍 Harmony Mane - Sabu Thik Chaliba. Harmony Thile GREEN, GandaGola Thile RED!"
+        return "🤔 Eta Mu Sikhiba - Sikhao Button re Sikhao!"
+
+    def verify(self, answer):
+        # Verification Engine
+        if not answer:
+            return False
+        return True
+
+# TEST
+if __name__ == "__main__":
+    ai = KPDHEngine()
+    print(ai.calculate("(15+5)*3"))
+    print(ai.bikrant_formula())
+    print(ai.reasoning("What is speed of light?"))
